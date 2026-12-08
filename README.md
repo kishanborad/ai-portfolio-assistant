@@ -41,10 +41,6 @@ npm run dev
 - Python (knowledge pipeline, embedding generation, pytest)
 - Docker + GitHub Actions CI
 
-## AI tools
-
-Built with [Claude Code](https://claude.ai/code) as the AI copilot for code generation, agent-driven development, and automated testing workflows.
-
 ## Author
 
 Kishan Borad
