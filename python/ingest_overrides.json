@@ -32,8 +32,8 @@
     "source_of_truth": "library"
   },
   "location": {
-    "base": "Jersey City, NJ",
-    "note": "No location renders on the portfolio site. The assistant answers Jersey City."
+    "base": "California",
+    "note": "No location renders on the portfolio site. The assistant answers California."
   },
   "project_blurbs": {
     "ai-assistant": "Ask questions about my experience and get answers from a language model running entirely in your browser. Questions are logged anonymously to improve answers."
