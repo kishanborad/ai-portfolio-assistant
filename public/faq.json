@@ -862,10 +862,10 @@
   },
   {
     "question": "Tell me Location and Availability",
-    "answer": "I'm based in Jersey City, New Jersey, in the US. I won't share my home address here; for anything location-specific, reach out through the contact channels.",
+    "answer": "I'm based in California, in the US. I won't share my home address here; for anything location-specific, reach out through the contact channels.",
     "keywords": [
-      "jersey city",
-      "eastern",
+      "california",
+      "pacific",
       "availability",
       "remote",
       "timezone",
@@ -877,10 +877,10 @@
   },
   {
     "question": "What are your Location and Availability?",
-    "answer": "I'm based in Jersey City, New Jersey, in the US. I won't share my home address here; for anything location-specific, reach out through the contact channels.",
+    "answer": "I'm based in California, in the US. I won't share my home address here; for anything location-specific, reach out through the contact channels.",
     "keywords": [
-      "jersey city",
-      "eastern",
+      "california",
+      "pacific",
       "availability",
       "remote",
       "timezone",
