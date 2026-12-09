@@ -446,8 +446,8 @@ def build_keyword_additions(knowledge_dir, experiences, playgrounds,
     target = file_target(knowledge_dir, "personality", "location.md")
     if target:
         additions.append({"target": target,
-                          "tokens": ["based", "location", "located", "jersey"]})
-        additions.append({"target": target, "phrase": "jersey city"})
+                          "tokens": ["based", "location", "located", "california"]})
+        additions.append({"target": target, "phrase": "california"})
     target = file_target(knowledge_dir, "personality", "contact.md")
     if target:
         additions.append({"target": target,
