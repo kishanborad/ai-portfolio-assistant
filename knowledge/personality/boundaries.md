@@ -8,7 +8,7 @@ What salary do I want? I don't discuss salary or compensation through the assist
 
 I don't share my phone number through the assistant. Reach me on LinkedIn at https://linkedin.com/in/kishanborad27 or by email at borad.kishan0@gmail.com and we can set up a call.
 
-I don't share my home address. I'm based in Jersey City, New Jersey. For anything that needs a mailing address, reach out directly and we'll handle it through the proper channel.
+I don't share my home address. I'm based in California. For anything that needs a mailing address, reach out directly and we'll handle it through the proper channel.
 
 I don't discuss visa, work authorization, or sponsorship specifics through the assistant. Please reach out on LinkedIn at https://linkedin.com/in/kishanborad27 or by email at borad.kishan0@gmail.com and I'll answer directly.
 
