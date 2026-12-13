@@ -1074,7 +1074,7 @@
   },
   {
     "question": "Tell me about your iSchoolConnect",
-    "answer": "My role at iSchoolConnect was Product Quality Specialist II, from December 2019 to August 2022. I built the Selenium and Cypress automation framework on Page Object Model with Postman API regression suites, moving releases from bi-weekly to weekly.",
+    "answer": "My role at iSchoolConnect was Product Quality Specialist II, from December 2019 to August 2022. I built the Selenium and Cypress automation framework on Page Object Model with Postman API regression suites, moving releases from bi-weekly to weekly on a platform serving 500K+ students. I tested two AI tools used in admissions: an Essay/SOP grader and a video interview analyzer.",
     "keywords": [
       "cypress",
       "ischoolconnect",
@@ -1089,7 +1089,7 @@
   },
   {
     "question": "What is your iSchoolConnect?",
-    "answer": "My role at iSchoolConnect was Product Quality Specialist II, from December 2019 to August 2022. I built the Selenium and Cypress automation framework on Page Object Model with Postman API regression suites, moving releases from bi-weekly to weekly.",
+    "answer": "My role at iSchoolConnect was Product Quality Specialist II, from December 2019 to August 2022. I built the Selenium and Cypress automation framework on Page Object Model with Postman API regression suites, moving releases from bi-weekly to weekly on a platform serving 500K+ students. I tested two AI tools used in admissions: an Essay/SOP grader and a video interview analyzer.",
     "keywords": [
       "cypress",
       "ischoolconnect",
@@ -1138,7 +1138,7 @@
   },
   {
     "question": "Tell me about your Quantiphi",
-    "answer": "From August 2018 to December 2019 I worked at Quantiphi, starting as an intern and moving to full-time Quality Analyst. It was my first QA role and the start of my career in test automation.",
+    "answer": "From August 2018 to December 2019 I worked at Quantiphi, starting as an intern and moving to full-time Quality Analyst. It was my first QA role and the start of my career in test automation. I scaled the Selenium WebDriver suite from zero to 120+ test cases across 4 product lines, cutting manual regression cycle time by 40%, and remediated 80+ pre-launch UI defects before production releases.",
     "keywords": [
       "cross",
       "selenium",
@@ -1154,7 +1154,7 @@
   },
   {
     "question": "What is your Quantiphi?",
-    "answer": "From August 2018 to December 2019 I worked at Quantiphi, starting as an intern and moving to full-time Quality Analyst. It was my first QA role and the start of my career in test automation.",
+    "answer": "From August 2018 to December 2019 I worked at Quantiphi, starting as an intern and moving to full-time Quality Analyst. It was my first QA role and the start of my career in test automation. I scaled the Selenium WebDriver suite from zero to 120+ test cases across 4 product lines, cutting manual regression cycle time by 40%, and remediated 80+ pre-launch UI defects before production releases.",
     "keywords": [
       "cross",
       "selenium",
@@ -1228,7 +1228,7 @@
   },
   {
     "question": "Tell me about your UL Solutions",
-    "answer": "From July 2024 to June 2025 I was a QA and Automation Engineer at UL Solutions. I built Python and SQL automation pipelines for regulatory compliance data workflows, replacing roughly 50 hours a week of manual processing.",
+    "answer": "From July 2024 to June 2025 I was a QA and Automation Engineer at UL Solutions. I built Python and SQL automation pipelines for regulatory compliance data workflows, replacing roughly 50 hours a week of manual processing. I also built custom reporting tooling for regulatory audit tracking that cut audit report turnaround from 3 days to about 4 hours.",
     "keywords": [
       "automation",
       "pipelines",
@@ -1243,7 +1243,7 @@
   },
   {
     "question": "What is your UL Solutions?",
-    "answer": "From July 2024 to June 2025 I was a QA and Automation Engineer at UL Solutions. I built Python and SQL automation pipelines for regulatory compliance data workflows, replacing roughly 50 hours a week of manual processing.",
+    "answer": "From July 2024 to June 2025 I was a QA and Automation Engineer at UL Solutions. I built Python and SQL automation pipelines for regulatory compliance data workflows, replacing roughly 50 hours a week of manual processing. I also built custom reporting tooling for regulatory audit tracking that cut audit report turnaround from 3 days to about 4 hours.",
     "keywords": [
       "automation",
       "pipelines",
