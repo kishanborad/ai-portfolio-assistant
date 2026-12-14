@@ -1,11 +1,12 @@
 name: Sync Knowledge Base
 
 on:
-  # Schedule removed 16 Nov 2026: the scheduled run pushed directly to main. Manual trigger kept until the replacement workflow is decided.
-  workflow_dispatch:       # Manual trigger
+  # Manual trigger only. Schedule stays off until Kishan enables it.
+  workflow_dispatch:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   sync:
@@ -31,14 +32,21 @@ jobs:
       - name: Rebuild knowledge base
         run: bash scripts/build-knowledge.sh
 
-      - name: Commit and push if changed
+      - name: Open pull request if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --staged --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "chore: auto-sync knowledge base with portfolio"
-            git push
+            echo "No changes, no pull request needed"
+            exit 0
           fi
+          BRANCH="sync/knowledge-$(date -u +%Y%m%d-%H%M%S)"
+          git checkout -b "$BRANCH"
+          git commit -m "chore: sync knowledge base with portfolio"
+          git push origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "Sync knowledge base with portfolio" \
+            --body "Automated sync from the portfolio repo. Review and merge manually. Questions are logged anonymously to improve answers."
