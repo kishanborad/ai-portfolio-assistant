@@ -44,11 +44,13 @@ STARTER_FAQS = [
     {
         "question": "Tell me about your experience",
         "answer": (
-            "I've been working in QA automation and software development "
-            "for about seven years. My focus is building test infrastructure "
-            "that teams rely on daily: Playwright and Selenium tests, CI "
-            "pipelines, visual regression, and actionable reporting. "
-            "Want to know about a specific role or project?"
+            "Since October 2026 I have been a Technical Product Manager at "
+            "4T Manufacturing, building AI automation for inventory reports, "
+            "a live production-floor dashboard from ShopKeeper data, and "
+            "consolidated Bills of Materials (BOMs) for client jobs. Before "
+            "that I spent about seven years in QA automation and software "
+            "development, most recently at Prudential Financial from July "
+            "2025 to August 2026. Want to know about a specific role or project?"
         ),
         "keywords": ["experience", "work", "career", "background", "resume"],
         "category": "resume",
@@ -101,9 +103,11 @@ def _build_projects_overview(knowledge_dir: str) -> dict:
             titles.append(meta.get("title", fname.replace(".md", "")))
 
     count = len(titles)
+    names = ", ".join(titles)
     answer = (
         f"I've built {count} interactive playgrounds that run in the browser "
-        f"with no server or signup needed. Want details on any of them?"
+        f"with no server or signup needed: {names}. "
+        f"Want details on any of them?"
     )
 
     suggestions = []
