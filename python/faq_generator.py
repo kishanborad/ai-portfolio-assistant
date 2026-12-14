@@ -18,6 +18,13 @@ import yaml
 
 FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.DOTALL)
 
+MAX_ANSWER_WORDS = 75
+
+
+def count_words(answer: str) -> int:
+    """Count whitespace-delimited words in an answer."""
+    return len(answer.split())
+
 # Category-specific question templates
 QUESTION_TEMPLATES: dict[str, list[str]] = {
     "resume": [
@@ -309,6 +316,19 @@ STARTER_FAQS = [
         "category": "resume",
         "suggestions": [],
     },
+    {
+        "question": "What are you doing?",
+        "answer": (
+            "Right now I am a Technical Product Manager at 4T Manufacturing. "
+            "I build AI automation scripts for inventory reports, a ShopKeeper "
+            "dashboard tracking production-floor jobs and due dates, and "
+            "consolidated Bills of Materials for client jobs. I also work with "
+            "clients to gather requirements and provide day-to-day assistance."
+        ),
+        "keywords": ["doing", "currently", "current", "role", "work", "now"],
+        "category": "resume",
+        "suggestions": [],
+    },
 ]
 
 
@@ -433,6 +453,15 @@ def write_faq_json(knowledge_dir: str, output_path: str) -> list[dict]:
     """Generate FAQs and write to JSON file, including starter FAQs."""
     projects_overview = _build_projects_overview(knowledge_dir)
     faqs = STARTER_FAQS + [projects_overview] + generate_faq(knowledge_dir)
+    over = [
+        f"{faq['question']} ({count_words(faq['answer'])} words)"
+        for faq in faqs
+        if count_words(faq["answer"]) > MAX_ANSWER_WORDS
+    ]
+    if over:
+        raise ValueError(
+            f"Answers over {MAX_ANSWER_WORDS} words: " + "; ".join(over)
+        )
 
     os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
