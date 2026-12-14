@@ -40,8 +40,34 @@ function isGarbage(words: string[], text: string): boolean {
   return false;
 }
 
+// Model meta-talk about its context must never reach the visitor,
+// e.g. "(Note: The provided context does not support the last phrase
+// \"jhjb...\", so it is disregarded.)" Strip those notes/sentences.
+export function stripContextNotes(text: string): string {
+  return text
+    .replace(/\(\s*note\s*:[^)]*\)/gi, ' ')
+    .replace(/\b(based on|according to) the (provided )?context,?\s*/gi, '')
+    .replace(/[^.!?]*\b(provided context|context (does not|doesn't|did not) (support|cover|mention)|based on the context|according to the context|disregarded)\b[^.!?]*[.!?]?/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+// Keyboard-mash / nonsense input ("jhjbknbkjkkjnkjnnk") gets the clean
+// fallback instead of a model answer. A token counts as nonsense when
+// it is long with almost no vowels, or has a long consonant run.
+export function isNonsenseQuery(query: string): boolean {
+  const tokens = query.toLowerCase().match(/[a-z]+/g) ?? [];
+  if (tokens.length === 0) return query.trim().length > 0;
+  const nonsense = tokens.filter((t) => {
+    if (t.length < 7) return false;
+    const vowels = (t.match(/[aeiou]/g) ?? []).length;
+    return vowels / t.length < 0.18 || /[^aeiou]{7,}/.test(t);
+  });
+  return nonsense.length > 0 && nonsense.length >= Math.ceil(tokens.length / 2);
+}
+
 export function sanitizeModelAnswer(text: string): { ok: boolean; answer: string } {
-  const stripped = text
+  const stripped = stripContextNotes(text)
     .replace(/^(assistant|response|system|user)\s*[:>]\s*/i, '')
     .replace(/\b(assistant|system|user)\s*[:>]\s*/gi, '')
     .trim();

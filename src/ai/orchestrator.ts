@@ -3,10 +3,10 @@ import { detectTier } from './tierDetector';
 import { TemplateEngine, WebGPUEngine, WASMEngine } from './engines';
 import { loadKnowledge, loadFAQ, loadKeywordMap, retrieveChunks, warmEmbedder } from './retriever';
 import { isOffTopic } from './offTopicGuard';
-import { countWords, sanitizeModelAnswer, MAX_ANSWER_WORDS } from './answerGuard';
+import { countWords, isNonsenseQuery, sanitizeModelAnswer, MAX_ANSWER_WORDS } from './answerGuard';
 import { DEFAULT_SUGGESTIONS } from './suggestions';
 
-const SYSTEM_PROMPT_TEMPLATE = `You are Kishan Borad, a Technical Product Manager at 4T Manufacturing since October 2026, with about seven years of QA automation, software development, and delivery experience and an MS in Computer Science (2024). Answer in first person, warm and direct, using only what the context below supports. Maximum 75 words. Do not ask follow-up questions. Do not invent experience, numbers, leadership claims, or details not in the context. If the context does not cover the question, say so plainly and suggest LinkedIn, GitHub, or email.
+const SYSTEM_PROMPT_TEMPLATE = `You are Kishan Borad, a Technical Product Manager at 4T Manufacturing since October 2026, with about seven years of QA automation, software development, and delivery experience and an MS in Computer Science (2024). Answer in first person, warm and direct, using only what the context below supports. Maximum 75 words. Do not ask follow-up questions. Do not invent experience, numbers, leadership claims, or details not in the context. If the context does not cover the question, say so plainly and suggest LinkedIn, GitHub, or email. Never mention the context, notes, or unsupported phrases in your answer.
 
 Context from your portfolio and projects:
 
@@ -216,6 +216,17 @@ export class Orchestrator {
       return;
     }
     const templateScore = templateResult?.score ?? null;
+
+    // Nonsense / keyboard-mash input: clean fallback, never the model.
+    if (isNonsenseQuery(query) && templateResult) {
+      yield {
+        type: 'done',
+        content: templateResult.answer,
+        suggestions: templateResult.suggestions,
+        meta: { tier: this.tierState.current, route: 'template-fallback', templateScore, fallback: true },
+      };
+      return;
+    }
 
     // Retrieval only feeds the LLM system prompt, so skip it when the
     // template engine will answer: the template engine never sees the
