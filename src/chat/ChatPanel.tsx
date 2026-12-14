@@ -6,6 +6,7 @@ import type { Orchestrator } from '../ai/orchestrator';
 import { logQuestionToServer } from '../ai/serverLog';
 import type { Theme } from './theme';
 import { readForcedTheme } from './theme';
+import { postAvatarEvent } from './avatarEvents';
 
 interface ChatPanelProps {
   orchestrator: Orchestrator;
@@ -132,6 +133,11 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
     onBusyChange?.(isTyping);
   }, [isTyping, onBusyChange]);
 
+  // Tell the embedding shell the chat is alive, for its avatar states.
+  useEffect(() => {
+    if (embed) postAvatarEvent('ready');
+  }, [embed]);
+
   useEffect(() => () => window.clearTimeout(answerTimerRef.current), []);
 
   const avatarState = isTyping ? 'thinking' : justAnswered ? 'speaking' : 'idle';
@@ -148,6 +154,7 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
     };
 
     setMessages((prev) => [...prev, userMessage]);
+    postAvatarEvent('thinking');
     setInput('');
     setSuggestions([]);
     setIsTyping(true);
@@ -186,7 +193,9 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
         durationMs: Date.now() - startedAt,
         firstTokenMs: null,
       });
+      postAvatarEvent('answering');
       setMessages((prev) => [...prev, { ...botMessage, content: fast.answer }]);
+      postAvatarEvent('answered');
       setIsTyping(false);
       setIsStreaming(false);
       setJustAnswered(true);
@@ -204,6 +213,7 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
         botContent += chunk.content;
         if (!started) {
           started = true;
+          postAvatarEvent('answering');
           setIsStreaming(true);
           setMessages((prev) => [...prev, { ...botMessage, content: botContent }]);
         } else {
@@ -230,6 +240,7 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
       firstTokenMs,
     });
 
+    postAvatarEvent('answered');
     if (!started) {
       setMessages((prev) => [...prev, { ...botMessage, content: botContent }]);
     } else {
@@ -325,7 +336,7 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
             ref={inputRef}
             type="text"
             value={input}
-            onChange={(e) => setInput(e.target.value)}
+            onChange={(e) => { setInput(e.target.value); postAvatarEvent('user-typing'); }}
             onKeyDown={handleKeyDown}
             placeholder="Ask about his work, projects, or skills..."
             className={`flex-1 bg-surface border border-line rounded-xl px-4 py-2.5 ${embed ? 'text-[13px]' : 'text-sm'} text-ink placeholder:text-dimmed focus:outline-none focus:ring-2 focus:ring-accent/30 focus:shadow-glow transition-all duration-200`}
