@@ -157,7 +157,7 @@
   },
   {
     "phrase": "live demos",
-    "target": "Tell me about Projects Overview"
+    "target": "Are there live demos of your projects?"
   },
   {
     "tokens": [
@@ -264,5 +264,32 @@
   {
     "phrase": "where do you work now",
     "target": "Tell me about your 4T Manufacturing"
+  },
+  {
+    "tokens": [
+      "manage",
+      "manager",
+      "mentor",
+      "mentoring"
+    ],
+    "target": "Did you manage anyone at Prudential?"
+  },
+  {
+    "tokens": [
+      "demo",
+      "demos"
+    ],
+    "target": "Are there live demos of your projects?"
+  },
+  {
+    "tokens": [
+      "model",
+      "tiers"
+    ],
+    "target": "What model does this assistant use?"
+  },
+  {
+    "phrase": "phi-3",
+    "target": "What model does this assistant use?"
   }
 ]
