@@ -4,7 +4,7 @@ import json
 import os
 import tempfile
 
-from faq_generator import generate_faq, write_faq_json
+from faq_generator import MAX_ANSWER_WORDS, count_words, generate_faq, write_faq_json
 
 
 class TestGenerateFaq:
@@ -83,3 +83,37 @@ class TestWriteFaqJson:
                 data = json.load(f)
             assert isinstance(data, list)
             assert len(data) >= 1
+
+
+class TestAnswerCap:
+    """Every generated answer must stay within the word cap."""
+
+    def test_cap_is_75(self):
+        assert MAX_ANSWER_WORDS == 75
+        assert count_words("one two three") == 3
+
+    def test_over_limit_knowledge_raises(self):
+        import pytest
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            knowledge_dir = os.path.join(tmpdir, "knowledge")
+            os.makedirs(os.path.join(knowledge_dir, "resume"))
+            with open(os.path.join(knowledge_dir, "resume", "long.md"), "w") as f:
+                f.write(
+                    "---\ntitle: Long\ncategory: resume\ntags: [long]\n---\n"
+                    + " ".join(["word"] * 76)
+                )
+            with pytest.raises(ValueError, match="over 75 words"):
+                write_faq_json(knowledge_dir, os.path.join(tmpdir, "faq.json"))
+
+    def test_at_limit_passes_and_starters_comply(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            knowledge_dir = os.path.join(tmpdir, "knowledge")
+            os.makedirs(os.path.join(knowledge_dir, "resume"))
+            with open(os.path.join(knowledge_dir, "resume", "ok.md"), "w") as f:
+                f.write(
+                    "---\ntitle: Ok\ncategory: resume\ntags: [ok]\n---\n"
+                    + " ".join(["word"] * 75)
+                )
+            faqs = write_faq_json(knowledge_dir, os.path.join(tmpdir, "faq.json"))
+        assert all(count_words(faq["answer"]) <= 75 for faq in faqs)
