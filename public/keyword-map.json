@@ -305,5 +305,20 @@
   {"phrase": "ignore regions", "target": "Can I ignore dynamic content in diffs?"},
   {"phrase": "window functions", "target": "Does the SQL workbench support window functions and CTEs?"},
   {"tokens": ["cte", "ctes"], "target": "Does the SQL workbench support window functions and CTEs?"},
-  {"phrase": "why did you build the event-stream", "target": "Why did you build the Event-Stream Playground?"}
+  {"phrase": "why did you build the event-stream", "target": "Why did you build the Event-Stream Playground?"},
+  {"phrase": "kanha support voice", "target": "Does Kanha support voice?"},
+  {"phrase": "kanha voice", "target": "Does Kanha support voice?"},
+  {"tokens": ["ner"], "target": "What does the NER step do in AI Document Intelligence?"},
+  {"phrase": "named entity", "target": "What does the NER step do in AI Document Intelligence?"},
+  {"phrase": "bug hunt use axe", "target": "Does Bug Hunt use axe-core?"},
+  {"phrase": "axe-core", "target": "Does Bug Hunt use axe-core?"},
+  {"phrase": "batch processing", "target": "Does the sentiment analysis system support batch processing?"},
+  {"phrase": "sentiment analysis system", "target": "Does the sentiment analysis system support batch processing?"},
+  {"tokens": ["oldest"], "target": "What is your oldest project?"},
+  {"phrase": "keep learning", "target": "How do you keep learning?"},
+  {"phrase": "learn new tools", "target": "How do you keep learning?"},
+  {"phrase": "shift-left", "target": "What is shift-left to you?"},
+  {"phrase": "shift left", "target": "What is shift-left to you?"},
+  {"phrase": "decision tree", "target": "What did you publish on decision trees?"},
+  {"tokens": ["ijariit"], "target": "What did you publish on decision trees?"}
 ]
