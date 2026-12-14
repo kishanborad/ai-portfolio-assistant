@@ -638,7 +638,7 @@
   },
   {
     "question": "Tell me About Me",
-    "answer": "I'm Kishan Borad, based in the US. I've spent about seven years in QA automation and software development across four companies, most recently as a Software Engineer in Test at Prudential, and I'm now moving from QA toward Product Owner, Scrum Master, and Associate Technical Program Manager roles.",
+    "answer": "I'm Kishan Borad, based in California. Since October 2026 I have been a Technical Product Manager at 4T Manufacturing, building AI automation scripts for inventory reports, a live production-floor dashboard fed by ShopKeeper, and consolidated Bills of Materials (BOMs) for client jobs. Before that I spent about seven years in QA automation and software development across four companies, most recently as a Software Engineer in Test at Prudential Financial from July 2025 to August 2026.",
     "keywords": [
       "about",
       "who",
@@ -652,7 +652,7 @@
   },
   {
     "question": "What are your About Me?",
-    "answer": "I'm Kishan Borad, based in the US. I've spent about seven years in QA automation and software development across four companies, most recently as a Software Engineer in Test at Prudential, and I'm now moving from QA toward Product Owner, Scrum Master, and Associate Technical Program Manager roles.",
+    "answer": "I'm Kishan Borad, based in California. Since October 2026 I have been a Technical Product Manager at 4T Manufacturing, building AI automation scripts for inventory reports, a live production-floor dashboard fed by ShopKeeper, and consolidated Bills of Materials (BOMs) for client jobs. Before that I spent about seven years in QA automation and software development across four companies, most recently as a Software Engineer in Test at Prudential Financial from July 2025 to August 2026.",
     "keywords": [
       "about",
       "who",
@@ -1042,7 +1042,7 @@
   },
   {
     "question": "Tell me about your Professional Experience",
-    "answer": "My career in QA automation and software development spans about seven years across four companies, from ed-tech startups to a regulatory compliance lab to Fortune 500 financial services.",
+    "answer": "My career timeline: Quantiphi from August 2018 to December 2019, iSchoolConnect from December 2019 to August 2022, UL Solutions from July 2024 to June 2025, Prudential Financial from July 2025 to August 2026, and since October 2026 I have been a Technical Product Manager at 4T Manufacturing. Before 4T, I spent about seven years in QA automation and software development across four companies, from ed-tech startups to a regulatory compliance lab to Fortune 500 financial services.",
     "keywords": [
       "qa",
       "work",
@@ -1058,7 +1058,7 @@
   },
   {
     "question": "What is your Professional Experience?",
-    "answer": "My career in QA automation and software development spans about seven years across four companies, from ed-tech startups to a regulatory compliance lab to Fortune 500 financial services.",
+    "answer": "My career timeline: Quantiphi from August 2018 to December 2019, iSchoolConnect from December 2019 to August 2022, UL Solutions from July 2024 to June 2025, Prudential Financial from July 2025 to August 2026, and since October 2026 I have been a Technical Product Manager at 4T Manufacturing. Before 4T, I spent about seven years in QA automation and software development across four companies, from ed-tech startups to a regulatory compliance lab to Fortune 500 financial services.",
     "keywords": [
       "qa",
       "work",
@@ -1318,6 +1318,38 @@
       "tools",
       "frameworks",
       "technical skills"
+    ],
+    "category": "resume",
+    "suggestions": []
+  },
+  {
+    "question": "Tell me about your 4T Manufacturing",
+    "answer": "Since October 2026 I have been a Technical Product Manager at 4T Manufacturing. I build AI automation scripts for inventory reports and a live dashboard that tracks production-floor jobs by status, flags jobs near due or past due, and shows which jobs are ready for production, with all data pulled from ShopKeeper. I also build consolidated Bills of Materials (BOMs) for jobs requested by different clients, and I work with clients on requirement gathering and day-to-day assistance.",
+    "keywords": [
+      "4t",
+      "manufacturing",
+      "product",
+      "shopkeeper",
+      "bom",
+      "dashboard",
+      "inventory",
+      "4t manufacturing"
+    ],
+    "category": "resume",
+    "suggestions": []
+  },
+  {
+    "question": "What is your 4T Manufacturing?",
+    "answer": "Since October 2026 I have been a Technical Product Manager at 4T Manufacturing. I build AI automation scripts for inventory reports and a live dashboard that tracks production-floor jobs by status, flags jobs near due or past due, and shows which jobs are ready for production, with all data pulled from ShopKeeper. I also build consolidated Bills of Materials (BOMs) for jobs requested by different clients, and I work with clients on requirement gathering and day-to-day assistance.",
+    "keywords": [
+      "4t",
+      "manufacturing",
+      "product",
+      "shopkeeper",
+      "bom",
+      "dashboard",
+      "inventory",
+      "4t manufacturing"
     ],
     "category": "resume",
     "suggestions": []
