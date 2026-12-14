@@ -164,5 +164,105 @@
       "ieee"
     ],
     "target": "Tell me about your Sentiment Analysis Using Neural Network"
+  },
+  {
+    "tokens": [
+      "ul"
+    ],
+    "target": "Tell me about your UL Solutions"
+  },
+  {
+    "phrase": "audit report",
+    "target": "Tell me about your UL Solutions"
+  },
+  {
+    "phrase": "report turnaround",
+    "target": "Tell me about your UL Solutions"
+  },
+  {
+    "tokens": [
+      "ischoolconnect"
+    ],
+    "target": "Tell me about your iSchoolConnect"
+  },
+  {
+    "phrase": "how many students",
+    "target": "Tell me about your iSchoolConnect"
+  },
+  {
+    "phrase": "students did the platform serve",
+    "target": "Tell me about your iSchoolConnect"
+  },
+  {
+    "tokens": [
+      "quantiphi"
+    ],
+    "target": "Tell me about your Quantiphi"
+  },
+  {
+    "phrase": "defects did you find",
+    "target": "Tell me about your Quantiphi"
+  },
+  {
+    "tokens": [
+      "prudential"
+    ],
+    "target": "Tell me about your Prudential Financial"
+  },
+  {
+    "tokens": [
+      "javascript"
+    ],
+    "target": "Tell me about your Playwright Experience"
+  },
+  {
+    "phrase": "typescript experience",
+    "target": "Tell me about your Playwright Experience"
+  },
+  {
+    "phrase": "javascript experience",
+    "target": "Tell me about your Playwright Experience"
+  },
+  {
+    "tokens": [
+      "appium",
+      "mobile"
+    ],
+    "target": "Tell me about your Mobile Testing Scope"
+  },
+  {
+    "tokens": [
+      "privacy",
+      "logged",
+      "logging"
+    ],
+    "target": "Tell me about AI Portfolio Assistant"
+  },
+  {
+    "phrase": "store my questions",
+    "target": "Tell me about AI Portfolio Assistant"
+  },
+  {
+    "phrase": "this assistant",
+    "target": "Tell me about AI Portfolio Assistant"
+  },
+  {
+    "tokens": [
+      "4t",
+      "shopkeeper",
+      "manufacturing",
+      "bom",
+      "boms",
+      "inventory"
+    ],
+    "target": "Tell me about your 4T Manufacturing"
+  },
+  {
+    "phrase": "current role",
+    "target": "Tell me about your 4T Manufacturing"
+  },
+  {
+    "phrase": "where do you work now",
+    "target": "Tell me about your 4T Manufacturing"
   }
 ]
