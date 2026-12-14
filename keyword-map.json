@@ -27,7 +27,6 @@
     "tokens": [
       "job",
       "jobs",
-      "worked",
       "working",
       "employment",
       "roles",
@@ -79,5 +78,91 @@
     "tokens": [
       "beliefs"
     ]
+  },
+  {
+    "tokens": [
+      "based",
+      "located",
+      "location"
+    ],
+    "target": "Tell me Location and Availability"
+  },
+  {
+    "phrase": "where do you live",
+    "target": "Tell me Location and Availability"
+  },
+  {
+    "phrase": "get in touch",
+    "target": "Tell me Contact"
+  },
+  {
+    "phrase": "how can i contact",
+    "target": "Tell me Contact"
+  },
+  {
+    "phrase": "contact him",
+    "target": "Tell me Contact"
+  },
+  {
+    "tokens": [
+      "contact"
+    ],
+    "target": "Tell me Contact"
+  },
+  {
+    "tokens": [
+      "bio"
+    ],
+    "target": "Tell me About Me"
+  },
+  {
+    "tokens": [
+      "timeline",
+      "companies"
+    ],
+    "target": "Tell me about your Professional Experience"
+  },
+  {
+    "phrase": "walk me through your career",
+    "target": "Tell me about your Professional Experience"
+  },
+  {
+    "phrase": "companies have you worked",
+    "target": "Tell me about your Professional Experience"
+  },
+  {
+    "tokens": [
+      "collaborate",
+      "collaborating"
+    ],
+    "target": "What is your Collaboration Philosophy?"
+  },
+  {
+    "phrase": "work with developers",
+    "target": "What is your Collaboration Philosophy?"
+  },
+  {
+    "tokens": [
+      "newest"
+    ],
+    "target": "Tell me about Projects Overview"
+  },
+  {
+    "phrase": "latest project",
+    "target": "Tell me about Projects Overview"
+  },
+  {
+    "phrase": "most recent project",
+    "target": "Tell me about Projects Overview"
+  },
+  {
+    "phrase": "live demos",
+    "target": "Tell me about Projects Overview"
+  },
+  {
+    "tokens": [
+      "ieee"
+    ],
+    "target": "Tell me about your Sentiment Analysis Using Neural Network"
   }
 ]
