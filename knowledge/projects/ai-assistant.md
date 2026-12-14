@@ -4,7 +4,7 @@ category: projects
 tags: [ai, chatbot, LLM, WebGPU, WASM, transformers, RAG, browser]
 ---
 
-This chatbot is the AI Portfolio Assistant, a browser-based chatbot that answers questions about my experience, projects, and skills. It runs a small language model (Phi-3) entirely in your browser and grounds every answer in a fixed knowledge base about my background. Questions are logged anonymously to improve answers.
+This chatbot is the AI Portfolio Assistant, a browser-based chatbot that answers questions about my experience, projects, and skills. It runs a small language model (Phi-3) entirely in your browser and grounds every answer in a fixed knowledge base about my background. Question text is logged server-side to improve answers; answers and IP addresses are not stored.
 
 It uses a three-tier approach: if your device supports WebGPU, it loads Phi-3-mini via WebLLM for real-time streaming responses. If only WASM is available, it falls back to Qwen2-0.5B via Transformers.js. And if neither works or while models are downloading, it uses FAQ-based template matching for instant responses.
 

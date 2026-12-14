@@ -4,7 +4,7 @@ category: projects
 tags: [projects, portfolio, overview, demos, flagship, newest, oldest]
 ---
 
-My portfolio site features six projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, and the AI Test Generator. I have built ten public repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They all run client-side in the browser with no server, and they are all public on my GitHub.
+My portfolio site features six projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, and the AI Test Generator. I have built ten public repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They all run client-side in the browser with no server, and they are all public on my GitHub. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.
 
 Which project should you look at first? The AI Portfolio Assistant, the chatbot you are using right now. It is my most recent project and my only starred repo. For QA evidence, look at the AI Test Generator next: it writes and runs categorized tests.
 
