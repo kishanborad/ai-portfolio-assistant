@@ -211,6 +211,104 @@ STARTER_FAQS = [
         "category": "projects",
         "suggestions": [],
     },
+    {
+        "question": "Does Kanha support voice?",
+        "answer": (
+            "Yes, Kanha has voice services, along with a search service, conversation "
+            "and memory stores, and integrations with 7 LLM providers. Kanha is a "
+            "desktop-style AI assistant presented as a working desktop operating "
+            "system in the browser, and it is not one of the seven projects featured "
+            "on my portfolio site."
+        ),
+        "keywords": ["kanha", "voice", "zarvis", "providers"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "What does the NER step do in AI Document Intelligence?",
+        "answer": (
+            "The NER step runs named entity recognition in the browser via a "
+            "Transformers.js worker, after OCR extracts the text with a Tesseract "
+            "worker. The wizard then walks through entity recognition and document "
+            "classification, entirely client-side."
+        ),
+        "keywords": ["ner", "entity", "recognition", "transformers", "document"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "Does Bug Hunt use axe-core?",
+        "answer": (
+            "Yes. Bug Hunt: Manual vs Automated runs three probe engines: "
+            "accessibility probes powered by axe-core, functional probes, and visual "
+            "probes, against demo scenarios including a health form, a metric board, "
+            "a shop, and a travel blog."
+        ),
+        "keywords": ["bug", "hunt", "axe-core", "accessibility", "probes"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "Does the sentiment analysis system support batch processing?",
+        "answer": (
+            "Yes. The sentiment analysis system supports batch processing and part- "
+            "of-speech tagging, with Swagger API docs. It has a FastAPI backend using "
+            "TensorFlow and NLTK, and a Next.js frontend, combining a Morphological "
+            "Sentence Pattern model with a convolutional neural network."
+        ),
+        "keywords": ["sentiment", "batch", "fastapi", "tensorflow", "next.js"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "What is your oldest project?",
+        "answer": (
+            "My oldest public project is the sentiment analysis system, from June "
+            "2025. It is an ML and NLP project rather than a QA or delivery tool, and "
+            "it is not one of the seven projects featured on my portfolio site."
+        ),
+        "keywords": ["oldest", "first", "project", "sentiment"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "How do you keep learning?",
+        "answer": (
+            "I learn by building. I follow conference talks and open-source repos, "
+            "and when I want to understand a tool deeply I build a small project with "
+            "it; each portfolio playground exists because I wanted to understand "
+            "something well enough to teach it."
+        ),
+        "keywords": ["learning", "learn", "keep", "self-directed", "building"],
+        "category": "personality",
+        "suggestions": [],
+    },
+    {
+        "question": "What is shift-left to you?",
+        "answer": (
+            "Shift-left means getting testing involved earlier, in design and code "
+            "review, rather than waiting until something is ready to test. I "
+            "introduced shift-left practices on a 12-engineer squad at Prudential and "
+            "mentored 3 junior QA engineers through code reviews and pair-testing. I "
+            "was not a formal leader or manager."
+        ),
+        "keywords": ["shift-left", "shift", "left", "earlier", "prudential"],
+        "category": "philosophy",
+        "suggestions": [],
+    },
+    {
+        "question": "What did you publish on decision trees?",
+        "answer": (
+            "My experience page lists a literature study titled An Analysis of "
+            "Decision Tree Pre-processing Techniques for Data Mining, in the IJARIIT "
+            "NCRENB-2018 conference proceedings. The site card shows no authors or "
+            "dates, so I can't give you more detail than the title and venue from "
+            "verified sources."
+        ),
+        "keywords": ["decision", "tree", "ijariit", "published", "publication"],
+        "category": "resume",
+        "suggestions": [],
+    },
 ]
 
 
