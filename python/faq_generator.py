@@ -77,6 +77,39 @@ STARTER_FAQS = [
             {"label": "What's your testing philosophy?", "query": "What is your testing philosophy?"},
         ],
     },
+    {
+        "question": "Did you manage anyone at Prudential?",
+        "answer": (
+            "No, I was not a manager at Prudential. I mentored 3 junior QA "
+            "engineers through code reviews, pair-testing, and shift-left practices."
+        ),
+        "keywords": ["manage", "manager", "mentor", "mentoring", "prudential"],
+        "category": "resume",
+        "suggestions": [],
+    },
+    {
+        "question": "Are there live demos of your projects?",
+        "answer": (
+            "Yes. The projects on my Work page have live demos you can open "
+            "and try in the browser. Each project card links to its demo and its code."
+        ),
+        "keywords": ["demo", "demos", "live", "projects"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "What model does this assistant use?",
+        "answer": (
+            "Three tiers. First a keyword map matches your question to a known "
+            "answer. Then an in-browser model, Phi-3 or Qwen2 depending on your "
+            "device, answers from my portfolio facts. If neither fits, you get a "
+            "plain fallback with my contact links. Questions are logged "
+            "anonymously to improve answers."
+        ),
+        "keywords": ["model", "tiers", "assistant", "phi-3", "qwen2"],
+        "category": "projects",
+        "suggestions": [],
+    },
 ]
 
 
