@@ -105,8 +105,9 @@ def _build_projects_overview(knowledge_dir: str) -> dict:
     count = len(titles)
     names = ", ".join(titles)
     answer = (
-        f"I've built {count} interactive playgrounds that run in the browser "
-        f"with no server or signup needed: {names}. "
+        f"I've built {count} interactive playgrounds that run in the browser, "
+        f"no signup needed: {names}. "
+        f"Questions are logged anonymously to improve answers. "
         f"Want details on any of them?"
     )
 
