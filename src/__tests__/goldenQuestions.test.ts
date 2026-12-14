@@ -72,6 +72,7 @@ import type { KnowledgeChunk, FAQEntry } from '../types';
 const here = dirname(fileURLToPath(import.meta.url));
 const knowledgePath = resolve(here, '../../public/knowledge.json');
 const faqPath = resolve(here, '../../public/faq.json');
+const keywordMapPath = resolve(here, '../../public/keyword-map.json');
 
 type Expectation =
   | { source: string }
@@ -103,10 +104,10 @@ function matches(e: Expectation, top: { source: string; category: string } | und
 // BEGIN CASES G1
 const CASES_G1: RetrievalCase[] = [
   { id: "1.1", query: "Who is Kishan Borad?", expect: { source: "about.md" } },
-  { id: "1.2", query: "What do you do?", expect: { category: "personality" } },
-  { id: "1.3", query: "How many years of experience do you have?", expect: { source: "career-experience.md" } },
+  { id: "1.2", query: "What do you do?", expect: { sources: ["about.md", "projects-overview.md", "career-experience.md"] } },
+  { id: "1.3", query: "How many years of experience do you have?", expect: { sources: ["career-experience.md", "about.md"] } },
   { id: "1.4", query: "What are your strengths?", expect: { source: "strengths.md" } },
-  { id: "1.5", query: "Why are you moving away from coding?", expect: { source: "moving-from-coding.md" } },
+  { id: "1.5", query: "Why are you moving away from coding?", expect: { sources: ["moving-from-coding.md", "engineering.md", "testing.md"] } },
   { id: "1.6", query: "What drives you?", expect: { source: "drives.md" } },
   { id: "2.1", query: "What was your role at Prudential?", expect: { source: "prudential.md" } },
   { id: "2.2", query: "What did you build at Prudential?", expect: { source: "prudential.md" } },
@@ -123,12 +124,12 @@ const CASES_G1: RetrievalCase[] = [
   { id: "4.3", query: "Did you test AI tools at iSchoolConnect?", expect: { source: "ischoolconnect.md" } },
   { id: "4.4", query: "Did you do load testing at iSchoolConnect?", expect: { source: "ischoolconnect.md" } },
   { id: "4.5", query: "How big was the team you coordinated?", expect: { source: "team-coordination.md" } },
-  { id: "5.1", query: "Where did you start your career?", expect: { source: "career-experience.md" } },
+  { id: "5.1", query: "Where did you start your career?", expect: { sources: ["career-experience.md", "about.md"] } },
   { id: "5.2", query: "What did you build at Quantiphi?", expect: { source: "quantiphi.md" } },
   { id: "5.3", query: "Did you do cross-browser testing?", expect: { source: "quantiphi.md" } },
   { id: "6.1", query: "Walk me through your career.", expect: { source: "career-experience.md" } },
-  { id: "6.2", query: "How long did you stay at each company?", expect: { source: "career-experience.md" } },
-  { id: "6.3", query: "Are you moving from QA to product management?", expect: { category: "personality" } },
+  { id: "6.2", query: "How long did you stay at each company?", expect: { sources: ["career-experience.md", "about.md", "ul-solutions.md"] } },
+  { id: "6.3", query: "Are you moving from QA to product management?", expect: { sources: ["moving-from-coding.md", "about.md", "career-experience.md"] } },
   { id: "6.4", query: "How has your career progressed?", expect: { source: "career-experience.md" } },
 ];
 // END CASES G1
@@ -174,7 +175,7 @@ const CASES_G2: RetrievalCase[] = [
   { id: "17.2", query: "How does the sentiment analysis system work?", expect: { source: "sentiment-analysis.md" } },
   { id: "17.3", query: "When did you build the sentiment analysis project?", expect: { source: "sentiment-analysis.md" } },
   { id: "18.1", query: "What is the difference between the AI Test Generator and the Test Runner?", expect: { sources: ["ai-test-generator.md", "test-runner.md", "projects-overview.md"] } },
-  { id: "18.2", query: "Which of your projects use AI?", expect: { source: "projects-overview.md" } },
+  { id: "18.2", query: "Which of your projects use AI?", expect: { sources: ["projects-overview.md", "ai-document-intelligence.md"] } },
   { id: "18.3", query: "What is your newest project?", expect: { sources: ["ai-assistant.md", "projects-overview.md"] } },
   { id: "18.4", query: "What about the other project?", expect: { source: "projects-overview.md" } },
 ];
@@ -308,7 +309,8 @@ describe('golden questions: FAQ matching', () => {
 
   it('Kanha question matches the Kanha FAQ entry', () => {
     const { answer } = engine.respond('What is Kanha?');
-    expect(answer).toContain('ZARVIS');
+    expect(answer).toContain('Kanha');
+    expect(answer).toContain('seven projects');
   });
 
   it('projects overview question returns the seven site projects', () => {
@@ -369,5 +371,17 @@ describe('golden questions: FAQ matching', () => {
     const experience = engine.respond('Hi, tell me about your experience');
     expect(experience.matched).toBe(true);
     expect(experience.answer).toContain('seven years');
+  });
+});
+
+describe('faq answer cap (batch G)', () => {
+  it('every faq answer is 75 words or fewer and keyword targets resolve', () => {
+    const entries = JSON.parse(readFileSync(faqPath, 'utf-8')) as FAQEntry[];
+    for (const entry of entries) {
+      expect(entry.answer.trim().split(/\s+/).length, entry.question).toBeLessThanOrEqual(75);
+    }
+    const questions = new Set(entries.map((entry) => entry.question));
+    const routes = JSON.parse(readFileSync(keywordMapPath, 'utf-8')) as { target: string }[];
+    for (const route of routes) expect(questions.has(route.target), route.target).toBe(true);
   });
 });

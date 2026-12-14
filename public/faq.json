@@ -83,6 +83,230 @@
     "suggestions": []
   },
   {
+    "question": "Tell me about the Essay grader and video interview tools.",
+    "answer": "At iSchoolConnect I tested two AI tools used in admissions: an Essay/SOP grader that assessed confidence, structure, plagiarism, and grammar, and a video interview analyzer that evaluated behavioral traits, confidence scores, facial expressions, and signs of cheating. I ran functional and API tests on both tools, which used machine learning models.",
+    "keywords": [
+      "essay",
+      "sop",
+      "grader",
+      "video",
+      "interview",
+      "admissions"
+    ],
+    "category": "resume",
+    "suggestions": []
+  },
+  {
+    "question": "Which browsers did you test on at Quantiphi?",
+    "answer": "At Quantiphi I executed functional, unit, and cross-browser testing across Chrome, Firefox, IE, and Opera, remediating 80+ pre-launch UI defects before every production release across all four product lines.",
+    "keywords": [
+      "browsers",
+      "chrome",
+      "firefox",
+      "opera",
+      "cross-browser",
+      "quantiphi"
+    ],
+    "category": "resume",
+    "suggestions": []
+  },
+  {
+    "question": "How has your career progressed?",
+    "answer": "I went from intern to full-time Quality Analyst at Quantiphi, then to Product Quality Specialist II at iSchoolConnect, then QA and Automation Engineer at UL Solutions, then Software Engineer in Test at Prudential, and since October 2026 I have been a Technical Product Manager at 4T Manufacturing. Each step added scope: bigger suites, bigger teams, and more ownership of strategy and delivery.",
+    "keywords": [
+      "progressed",
+      "progression",
+      "trajectory",
+      "career",
+      "intern"
+    ],
+    "category": "resume",
+    "suggestions": []
+  },
+  {
+    "question": "What happens if my browser has no WebGPU?",
+    "answer": "If your browser has no WebGPU, the assistant falls back to a smaller in- browser model, Qwen2 via WASM. If neither works, or while a model is downloading, it answers from a keyword map matched to known answers, with a plain fallback and my contact links if nothing fits. Questions are logged anonymously to improve answers.",
+    "keywords": [
+      "webgpu",
+      "wasm",
+      "qwen2",
+      "browser",
+      "fallback"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "Why did you build the AI Test Generator?",
+    "answer": "I built it to bridge the gap between manual QA descriptions and executable test scripts. You describe what to test in plain English or record your clicks, and an in-browser LLM writes categorized test code, runs it against a sandbox, and exports to Playwright or Cypress. Other generators need API keys, cloud accounts, or subscriptions; this one runs the model in the browser tab.",
+    "keywords": [
+      "why",
+      "generator",
+      "bridge",
+      "manual",
+      "descriptions"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "Can I ignore dynamic content in diffs?",
+    "answer": "Yes. In the Visual Regression Lab you can draw ignore regions to exclude dynamic content from the diff. You can also tune the color distance threshold, set a mismatch percentage gate, control anti-aliasing, and customize the diff highlight color.",
+    "keywords": [
+      "ignore",
+      "regions",
+      "dynamic",
+      "diffs",
+      "visual",
+      "regression"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "Does the SQL workbench support window functions and CTEs?",
+    "answer": "Yes. The SQL Analytics Workbench is backed by DuckDB compiled to WebAssembly, so the SQL dialect supports window functions, CTEs, aggregations, and joins. You write queries against preloaded datasets and see results as tables or charts.",
+    "keywords": [
+      "window",
+      "functions",
+      "cte",
+      "ctes",
+      "sql",
+      "duckdb"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "Why did you build the Event-Stream Playground?",
+    "answer": "I built it to internalize how distributed event systems behave under pressure and to understand Kafka partition mechanics deeply enough to teach them. It is a learning project: I have no verified professional Kafka work in my roles, and I won't claim otherwise.",
+    "keywords": [
+      "why",
+      "event-stream",
+      "kafka",
+      "learning",
+      "partition"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "Does Kanha support voice?",
+    "answer": "Yes, Kanha has voice services, along with a search service, conversation and memory stores, and integrations with 7 LLM providers. Kanha is a desktop-style AI assistant presented as a working desktop operating system in the browser, and it is not one of the seven projects featured on my portfolio site.",
+    "keywords": [
+      "kanha",
+      "voice",
+      "zarvis",
+      "providers"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "What does the NER step do in AI Document Intelligence?",
+    "answer": "The NER step runs named entity recognition in the browser via a Transformers.js worker, after OCR extracts the text with a Tesseract worker. The wizard then walks through entity recognition and document classification, entirely client-side.",
+    "keywords": [
+      "ner",
+      "entity",
+      "recognition",
+      "transformers",
+      "document"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "Does Bug Hunt use axe-core?",
+    "answer": "Yes. Bug Hunt: Manual vs Automated runs three probe engines: accessibility probes powered by axe-core, functional probes, and visual probes, against demo scenarios including a health form, a metric board, a shop, and a travel blog.",
+    "keywords": [
+      "bug",
+      "hunt",
+      "axe-core",
+      "accessibility",
+      "probes"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "Does the sentiment analysis system support batch processing?",
+    "answer": "Yes. The sentiment analysis system supports batch processing and part- of-speech tagging, with Swagger API docs. It has a FastAPI backend using TensorFlow and NLTK, and a Next.js frontend, combining a Morphological Sentence Pattern model with a convolutional neural network.",
+    "keywords": [
+      "sentiment",
+      "batch",
+      "fastapi",
+      "tensorflow",
+      "next.js"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "What is your oldest project?",
+    "answer": "My oldest public project is the sentiment analysis system, from June 2025. It is an ML and NLP project rather than a QA or delivery tool, and it is not one of the seven projects featured on my portfolio site.",
+    "keywords": [
+      "oldest",
+      "first",
+      "project",
+      "sentiment"
+    ],
+    "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "How do you keep learning?",
+    "answer": "I learn by building. I follow conference talks and open-source repos, and when I want to understand a tool deeply I build a small project with it; each portfolio playground exists because I wanted to understand something well enough to teach it.",
+    "keywords": [
+      "learning",
+      "learn",
+      "keep",
+      "self-directed",
+      "building"
+    ],
+    "category": "personality",
+    "suggestions": []
+  },
+  {
+    "question": "What is shift-left to you?",
+    "answer": "Shift-left means getting testing involved earlier, in design and code review, rather than waiting until something is ready to test. I introduced shift-left practices on a 12-engineer squad at Prudential and mentored 3 junior QA engineers through code reviews and pair-testing. I was not a formal leader or manager.",
+    "keywords": [
+      "shift-left",
+      "shift",
+      "left",
+      "earlier",
+      "prudential"
+    ],
+    "category": "philosophy",
+    "suggestions": []
+  },
+  {
+    "question": "What did you publish on decision trees?",
+    "answer": "My experience page lists a literature study titled An Analysis of Decision Tree Pre-processing Techniques for Data Mining, in the IJARIIT NCRENB-2018 conference proceedings. The site card shows no authors or dates, so I can't give you more detail than the title and venue from verified sources.",
+    "keywords": [
+      "decision",
+      "tree",
+      "ijariit",
+      "published",
+      "publication"
+    ],
+    "category": "resume",
+    "suggestions": []
+  },
+  {
+    "question": "What are you doing?",
+    "answer": "Right now I am a Technical Product Manager at 4T Manufacturing. I build AI automation scripts for inventory reports, a ShopKeeper dashboard tracking production-floor jobs and due dates, and consolidated Bills of Materials for client jobs. I also work with clients to gather requirements and provide day-to-day assistance.",
+    "keywords": [
+      "doing",
+      "currently",
+      "current",
+      "role",
+      "work",
+      "now"
+    ],
+    "category": "resume",
+    "suggestions": []
+  },
+  {
     "question": "Show me your projects",
     "answer": "I've built 7 interactive playgrounds that run in the browser, no signup needed: AI Portfolio Assistant, AI Test Generator, Event-Stream Playground, Release Readiness Dashboard, SQL Analytics Workbench, Test Runner Playground, Visual Regression Lab. Questions are logged anonymously to improve answers. Want details on any of them?",
     "keywords": [
@@ -117,12 +341,12 @@
     "question": "Tell me About Me",
     "answer": "I'm Kishan Borad, based in California. Since October 2026 I have been a Technical Product Manager at 4T Manufacturing, building AI automation scripts for inventory reports, a live production-floor dashboard fed by ShopKeeper, and consolidated Bills of Materials (BOMs) for client jobs. Before that I spent about seven years in QA automation and software development across four companies, most recently as a Software Engineer in Test at Prudential Financial from July 2025 to August 2026.",
     "keywords": [
-      "background",
-      "kishan",
-      "personal",
-      "about",
       "interests",
+      "personal",
       "borad",
+      "kishan",
+      "background",
+      "about",
       "who",
       "about me"
     ],
@@ -133,12 +357,12 @@
     "question": "What are your About Me?",
     "answer": "I'm Kishan Borad, based in California. Since October 2026 I have been a Technical Product Manager at 4T Manufacturing, building AI automation scripts for inventory reports, a live production-floor dashboard fed by ShopKeeper, and consolidated Bills of Materials (BOMs) for client jobs. Before that I spent about seven years in QA automation and software development across four companies, most recently as a Software Engineer in Test at Prudential Financial from July 2025 to August 2026.",
     "keywords": [
-      "background",
-      "kishan",
-      "personal",
-      "about",
       "interests",
+      "personal",
       "borad",
+      "kishan",
+      "background",
+      "about",
       "who",
       "about me"
     ],
@@ -149,15 +373,15 @@
     "question": "Tell me Boundaries",
     "answer": "What salary do I want? I don't discuss salary or compensation through the assistant. If you have a role in mind, reach out on LinkedIn at https://linkedin.com/in/kishanborad27 or by email at borad.kishan0@gmail.com and we can discuss it directly.",
     "keywords": [
-      "personal",
-      "compensation",
-      "phone",
-      "visa",
       "sponsorship",
-      "address",
-      "boundaries",
-      "salary",
+      "personal",
       "private",
+      "boundaries",
+      "compensation",
+      "visa",
+      "salary",
+      "phone",
+      "address",
       "boundaries"
     ],
     "category": "personality",
@@ -167,15 +391,15 @@
     "question": "What are your Boundaries?",
     "answer": "What salary do I want? I don't discuss salary or compensation through the assistant. If you have a role in mind, reach out on LinkedIn at https://linkedin.com/in/kishanborad27 or by email at borad.kishan0@gmail.com and we can discuss it directly.",
     "keywords": [
-      "personal",
-      "compensation",
-      "phone",
-      "visa",
       "sponsorship",
-      "address",
-      "boundaries",
-      "salary",
+      "personal",
       "private",
+      "boundaries",
+      "compensation",
+      "visa",
+      "salary",
+      "phone",
+      "address",
       "boundaries"
     ],
     "category": "personality",
@@ -185,11 +409,11 @@
     "question": "Tell me Contact",
     "answer": "You can reach me on LinkedIn at https://linkedin.com/in/kishanborad27, on GitHub at https://github.com/kishanborad, or by email at borad.kishan0@gmail.com.",
     "keywords": [
-      "linkedin",
-      "reach",
-      "contact",
-      "github",
       "email",
+      "reach",
+      "github",
+      "contact",
+      "linkedin",
       "contact"
     ],
     "category": "personality",
@@ -199,11 +423,11 @@
     "question": "What are your Contact?",
     "answer": "You can reach me on LinkedIn at https://linkedin.com/in/kishanborad27, on GitHub at https://github.com/kishanborad, or by email at borad.kishan0@gmail.com.",
     "keywords": [
-      "linkedin",
-      "reach",
-      "contact",
-      "github",
       "email",
+      "reach",
+      "github",
+      "contact",
+      "linkedin",
       "contact"
     ],
     "category": "personality",
@@ -213,11 +437,11 @@
     "question": "Tell me What Drives Me",
     "answer": "What drives me is the intersection of testing and development. I don't think of QA and dev as separate disciplines. I write production-quality code that makes testing better, and I bring a tester's eye for edge cases into everything I build.",
     "keywords": [
+      "problems",
       "drives",
       "interests",
-      "testing",
       "motivation",
-      "problems",
+      "testing",
       "development",
       "what drives me"
     ],
@@ -228,11 +452,11 @@
     "question": "What are your What Drives Me?",
     "answer": "What drives me is the intersection of testing and development. I don't think of QA and dev as separate disciplines. I write production-quality code that makes testing better, and I bring a tester's eye for edge cases into everything I build.",
     "keywords": [
+      "problems",
       "drives",
       "interests",
-      "testing",
       "motivation",
-      "problems",
+      "testing",
       "development",
       "what drives me"
     ],
@@ -243,10 +467,10 @@
     "question": "Tell me GitHub Profile",
     "answer": "My GitHub profile is at github.com/kishanborad. All ten of my public portfolio projects are there, including the AI Portfolio Assistant you are using now.",
     "keywords": [
-      "profile",
+      "repos",
       "code",
       "github",
-      "repos",
+      "profile",
       "github profile"
     ],
     "category": "personality",
@@ -256,10 +480,10 @@
     "question": "What are your GitHub Profile?",
     "answer": "My GitHub profile is at github.com/kishanborad. All ten of my public portfolio projects are there, including the AI Portfolio Assistant you are using now.",
     "keywords": [
-      "profile",
+      "repos",
       "code",
       "github",
-      "repos",
+      "profile",
       "github profile"
     ],
     "category": "personality",
@@ -269,10 +493,10 @@
     "question": "Tell me Goals",
     "answer": "My near-term goal is to work at a company where engineering quality is a competitive advantage, not a checkbox. I want to be in a role where I can influence how testing is done across the organization \u2014 not just write tests, but shape the strategy, tools, and culture.",
     "keywords": [
-      "growth",
-      "aspirations",
       "goals",
       "career",
+      "growth",
+      "aspirations",
       "future",
       "goals"
     ],
@@ -283,10 +507,10 @@
     "question": "What are your Goals?",
     "answer": "My near-term goal is to work at a company where engineering quality is a competitive advantage, not a checkbox. I want to be in a role where I can influence how testing is done across the organization \u2014 not just write tests, but shape the strategy, tools, and culture.",
     "keywords": [
-      "growth",
-      "aspirations",
       "goals",
       "career",
+      "growth",
+      "aspirations",
       "future",
       "goals"
     ],
@@ -298,9 +522,9 @@
     "answer": "My LinkedIn profile is at linkedin.com/in/kishanborad27. That is the best place to connect professionally.",
     "keywords": [
       "profile",
-      "linkedin",
-      "professional",
       "connect",
+      "professional",
+      "linkedin",
       "linkedin profile"
     ],
     "category": "personality",
@@ -311,9 +535,9 @@
     "answer": "My LinkedIn profile is at linkedin.com/in/kishanborad27. That is the best place to connect professionally.",
     "keywords": [
       "profile",
-      "linkedin",
-      "professional",
       "connect",
+      "professional",
+      "linkedin",
       "linkedin profile"
     ],
     "category": "personality",
@@ -323,12 +547,12 @@
     "question": "Tell me Location and Availability",
     "answer": "I'm based in California, in the US. I won't share my home address here; for anything location-specific, reach out through the contact channels.",
     "keywords": [
-      "location",
-      "remote",
-      "availability",
-      "pacific",
-      "california",
       "timezone",
+      "california",
+      "pacific",
+      "availability",
+      "remote",
+      "location",
       "location and availability"
     ],
     "category": "personality",
@@ -338,12 +562,12 @@
     "question": "What are your Location and Availability?",
     "answer": "I'm based in California, in the US. I won't share my home address here; for anything location-specific, reach out through the contact channels.",
     "keywords": [
-      "location",
-      "remote",
-      "availability",
-      "pacific",
-      "california",
       "timezone",
+      "california",
+      "pacific",
+      "availability",
+      "remote",
+      "location",
       "location and availability"
     ],
     "category": "personality",
@@ -351,15 +575,15 @@
   },
   {
     "question": "Tell me Career Pivot",
-    "answer": "Why are you moving away from coding? I'm moving away from coding-heavy QA work because I want to influence how quality and delivery work across an organization: shaping strategy, tools, and culture, not just writing tests. That is why I'm now focused on Product Owner / Associate Product Manager, Scrum Master / Agile Delivery Lead, and Associate Technical Program Manager roles. I bring 7 years of QA and delivery experience to that work, including mentoring 3 junior QA engineers at Prudential, coordinating a 6-person QA team at iSchoolConnect, cutting the regression cycle by 40% at Quantiphi, and moving releases from biweekly to weekly at iSchoolConnect.",
+    "answer": "I moved away from coding-heavy QA work to influence quality and delivery across an organization, shaping strategy, tools, and culture, not just writing tests. I now focus on Product Owner, Associate Product Manager, Scrum Master, Agile Delivery Lead, and Associate Technical Program Manager roles. I bring about seven years of QA and delivery experience, including mentoring 3 junior QA engineers and coordinating a 6-person QA team.",
     "keywords": [
-      "pivot",
+      "tpm",
+      "coding",
+      "scrum",
       "moving",
+      "pivot",
       "career change",
       "product",
-      "scrum",
-      "coding",
-      "tpm",
       "career pivot"
     ],
     "category": "personality",
@@ -367,15 +591,15 @@
   },
   {
     "question": "What are your Career Pivot?",
-    "answer": "Why are you moving away from coding? I'm moving away from coding-heavy QA work because I want to influence how quality and delivery work across an organization: shaping strategy, tools, and culture, not just writing tests. That is why I'm now focused on Product Owner / Associate Product Manager, Scrum Master / Agile Delivery Lead, and Associate Technical Program Manager roles. I bring 7 years of QA and delivery experience to that work, including mentoring 3 junior QA engineers at Prudential, coordinating a 6-person QA team at iSchoolConnect, cutting the regression cycle by 40% at Quantiphi, and moving releases from biweekly to weekly at iSchoolConnect.",
+    "answer": "I moved away from coding-heavy QA work to influence quality and delivery across an organization, shaping strategy, tools, and culture, not just writing tests. I now focus on Product Owner, Associate Product Manager, Scrum Master, Agile Delivery Lead, and Associate Technical Program Manager roles. I bring about seven years of QA and delivery experience, including mentoring 3 junior QA engineers and coordinating a 6-person QA team.",
     "keywords": [
-      "pivot",
+      "tpm",
+      "coding",
+      "scrum",
       "moving",
+      "pivot",
       "career change",
       "product",
-      "scrum",
-      "coding",
-      "tpm",
       "career pivot"
     ],
     "category": "personality",
@@ -387,8 +611,8 @@
     "keywords": [
       "advantages",
       "skills",
-      "what i'm good at",
       "strengths",
+      "what i'm good at",
       "strengths"
     ],
     "category": "personality",
@@ -400,8 +624,8 @@
     "keywords": [
       "advantages",
       "skills",
-      "what i'm good at",
       "strengths",
+      "what i'm good at",
       "strengths"
     ],
     "category": "personality",
@@ -412,10 +636,10 @@
     "answer": "I think the best quality work comes from tight collaboration between developers and QA, not from throwing builds over a wall. I prefer being involved early \u2014 during design discussions, PR reviews, and architecture decisions \u2014 rather than waiting until something is \"ready to test.\"",
     "keywords": [
       "code review",
-      "collaboration",
-      "process",
-      "teamwork",
       "communication",
+      "collaboration",
+      "teamwork",
+      "process",
       "collaboration philosophy"
     ],
     "category": "philosophy",
@@ -426,10 +650,10 @@
     "answer": "I think the best quality work comes from tight collaboration between developers and QA, not from throwing builds over a wall. I prefer being involved early \u2014 during design discussions, PR reviews, and architecture decisions \u2014 rather than waiting until something is \"ready to test.\"",
     "keywords": [
       "code review",
-      "collaboration",
-      "process",
-      "teamwork",
       "communication",
+      "collaboration",
+      "teamwork",
+      "process",
       "collaboration philosophy"
     ],
     "category": "philosophy",
@@ -439,11 +663,11 @@
     "question": "What is your Engineering Philosophy?",
     "answer": "I believe good engineering is about making the right tradeoffs, not chasing perfection. Ship working software, get feedback, iterate. But \"working\" includes maintainable, testable, and observable \u2014 not just \"it passes QA.\"",
     "keywords": [
-      "engineering",
-      "craft",
-      "software design",
       "principles",
       "philosophy",
+      "software design",
+      "craft",
+      "engineering",
       "engineering philosophy"
     ],
     "category": "philosophy",
@@ -453,11 +677,11 @@
     "question": "Tell me about your approach to engineering",
     "answer": "I believe good engineering is about making the right tradeoffs, not chasing perfection. Ship working software, get feedback, iterate. But \"working\" includes maintainable, testable, and observable \u2014 not just \"it passes QA.\"",
     "keywords": [
-      "engineering",
-      "craft",
-      "software design",
       "principles",
       "philosophy",
+      "software design",
+      "craft",
+      "engineering",
       "engineering philosophy"
     ],
     "category": "philosophy",
@@ -467,12 +691,12 @@
     "question": "What is your Testing Philosophy?",
     "answer": "I think of test automation as infrastructure, not an afterthought. A test suite should be a system you can reason about \u2014 with its own architecture, performance budget, and maintenance plan. When tests are slow, flaky, or hard to understand, I treat that as a bug in the test infrastructure, not an acceptable cost of doing business.",
     "keywords": [
-      "strategy",
-      "quality",
-      "testing",
-      "automation",
       "principles",
+      "quality",
       "philosophy",
+      "testing",
+      "strategy",
+      "automation",
       "testing philosophy"
     ],
     "category": "philosophy",
@@ -482,12 +706,12 @@
     "question": "Tell me about your approach to testing",
     "answer": "I think of test automation as infrastructure, not an afterthought. A test suite should be a system you can reason about \u2014 with its own architecture, performance budget, and maintenance plan. When tests are slow, flaky, or hard to understand, I treat that as a bug in the test infrastructure, not an acceptable cost of doing business.",
     "keywords": [
-      "strategy",
-      "quality",
-      "testing",
-      "automation",
       "principles",
+      "quality",
       "philosophy",
+      "testing",
+      "strategy",
+      "automation",
       "testing philosophy"
     ],
     "category": "philosophy",
@@ -495,15 +719,15 @@
   },
   {
     "question": "Tell me about your 4T Manufacturing",
-    "answer": "Since October 2026 I have been a Technical Product Manager at 4T Manufacturing. I build AI automation scripts for inventory reports and a live dashboard that tracks production-floor jobs by status, flags jobs near due or past due, and shows which jobs are ready for production, with all data pulled from ShopKeeper. I also build consolidated Bills of Materials (BOMs) for jobs requested by different clients, and I work with clients on requirement gathering and day-to-day assistance.",
+    "answer": "Since October 2026, I have been a Technical Product Manager at 4T Manufacturing. I build AI automation scripts for inventory reports and a dashboard tracking production-floor jobs by status, flagging jobs near due or past due and showing jobs ready for production, using ShopKeeper data. I also build consolidated Bills of Materials and work with clients on requirements and assistance.",
     "keywords": [
       "4t",
-      "inventory",
-      "manufacturing",
       "bom",
-      "product",
-      "shopkeeper",
+      "manufacturing",
       "dashboard",
+      "inventory",
+      "shopkeeper",
+      "product",
       "4t manufacturing"
     ],
     "category": "resume",
@@ -511,15 +735,15 @@
   },
   {
     "question": "What is your 4T Manufacturing?",
-    "answer": "Since October 2026 I have been a Technical Product Manager at 4T Manufacturing. I build AI automation scripts for inventory reports and a live dashboard that tracks production-floor jobs by status, flags jobs near due or past due, and shows which jobs are ready for production, with all data pulled from ShopKeeper. I also build consolidated Bills of Materials (BOMs) for jobs requested by different clients, and I work with clients on requirement gathering and day-to-day assistance.",
+    "answer": "Since October 2026, I have been a Technical Product Manager at 4T Manufacturing. I build AI automation scripts for inventory reports and a dashboard tracking production-floor jobs by status, flagging jobs near due or past due and showing jobs ready for production, using ShopKeeper data. I also build consolidated Bills of Materials and work with clients on requirements and assistance.",
     "keywords": [
       "4t",
-      "inventory",
-      "manufacturing",
       "bom",
-      "product",
-      "shopkeeper",
+      "manufacturing",
       "dashboard",
+      "inventory",
+      "shopkeeper",
+      "product",
       "4t manufacturing"
     ],
     "category": "resume",
@@ -529,10 +753,10 @@
     "question": "Tell me about your API Testing",
     "answer": "I have done API testing across REST and GraphQL. At Prudential I wrote API tests for the REST and GraphQL services behind retirement projections, with contract checks that catch schema drift before release. I used Postman API regression suites at iSchoolConnect as part of the automation framework. I also list REST Assured and API contract testing in my practices.",
     "keywords": [
-      "contract",
       "api",
-      "graphql",
       "postman",
+      "graphql",
+      "contract",
       "rest",
       "api testing"
     ],
@@ -543,10 +767,10 @@
     "question": "What is your API Testing?",
     "answer": "I have done API testing across REST and GraphQL. At Prudential I wrote API tests for the REST and GraphQL services behind retirement projections, with contract checks that catch schema drift before release. I used Postman API regression suites at iSchoolConnect as part of the automation framework. I also list REST Assured and API contract testing in my practices.",
     "keywords": [
-      "contract",
       "api",
-      "graphql",
       "postman",
+      "graphql",
+      "contract",
       "rest",
       "api testing"
     ],
@@ -555,15 +779,15 @@
   },
   {
     "question": "Tell me about your Professional Experience",
-    "answer": "My career timeline: Quantiphi from August 2018 to December 2019, iSchoolConnect from December 2019 to August 2022, UL Solutions from July 2024 to June 2025, Prudential Financial from July 2025 to August 2026, and since October 2026 I have been a Technical Product Manager at 4T Manufacturing. Before 4T, I spent about seven years in QA automation and software development across four companies, from ed-tech startups to a regulatory compliance lab to Fortune 500 financial services.",
+    "answer": "My timeline: Quantiphi, August 2018 to December 2019; iSchoolConnect, December 2019 to August 2022; UL Solutions, July 2024 to June 2025; Prudential Financial, July 2025 to August 2026; and Technical Product Manager at 4T Manufacturing since October 2026. Before 4T, I spent about seven years in QA automation and software development across four companies.",
     "keywords": [
-      "qa",
-      "sdet",
       "career",
-      "testing",
       "work",
-      "automation",
+      "sdet",
       "experience",
+      "qa",
+      "testing",
+      "automation",
       "professional experience"
     ],
     "category": "resume",
@@ -571,15 +795,15 @@
   },
   {
     "question": "What is your Professional Experience?",
-    "answer": "My career timeline: Quantiphi from August 2018 to December 2019, iSchoolConnect from December 2019 to August 2022, UL Solutions from July 2024 to June 2025, Prudential Financial from July 2025 to August 2026, and since October 2026 I have been a Technical Product Manager at 4T Manufacturing. Before 4T, I spent about seven years in QA automation and software development across four companies, from ed-tech startups to a regulatory compliance lab to Fortune 500 financial services.",
+    "answer": "My timeline: Quantiphi, August 2018 to December 2019; iSchoolConnect, December 2019 to August 2022; UL Solutions, July 2024 to June 2025; Prudential Financial, July 2025 to August 2026; and Technical Product Manager at 4T Manufacturing since October 2026. Before 4T, I spent about seven years in QA automation and software development across four companies.",
     "keywords": [
-      "qa",
-      "sdet",
       "career",
-      "testing",
       "work",
-      "automation",
+      "sdet",
       "experience",
+      "qa",
+      "testing",
+      "automation",
       "professional experience"
     ],
     "category": "resume",
@@ -591,9 +815,9 @@
     "keywords": [
       "university",
       "learning",
-      "education",
-      "degree",
       "computer science",
+      "degree",
+      "education",
       "education"
     ],
     "category": "resume",
@@ -605,9 +829,9 @@
     "keywords": [
       "university",
       "learning",
-      "education",
-      "degree",
       "computer science",
+      "degree",
+      "education",
       "education"
     ],
     "category": "resume",
@@ -617,12 +841,12 @@
     "question": "Tell me about your iSchoolConnect",
     "answer": "My role at iSchoolConnect was Product Quality Specialist II, from December 2019 to August 2022. I built the Selenium and Cypress automation framework on Page Object Model with Postman API regression suites, moving releases from bi-weekly to weekly on a platform serving 500K+ students. I tested two AI tools used in admissions: an Essay/SOP grader and a video interview analyzer.",
     "keywords": [
-      "cypress",
       "ai",
-      "load testing",
-      "selenium",
-      "coordination",
       "ischoolconnect",
+      "coordination",
+      "selenium",
+      "load testing",
+      "cypress",
       "ischoolconnect"
     ],
     "category": "resume",
@@ -632,12 +856,12 @@
     "question": "What is your iSchoolConnect?",
     "answer": "My role at iSchoolConnect was Product Quality Specialist II, from December 2019 to August 2022. I built the Selenium and Cypress automation framework on Page Object Model with Postman API regression suites, moving releases from bi-weekly to weekly on a platform serving 500K+ students. I tested two AI tools used in admissions: an Essay/SOP grader and a video interview analyzer.",
     "keywords": [
-      "cypress",
       "ai",
-      "load testing",
-      "selenium",
-      "coordination",
       "ischoolconnect",
+      "coordination",
+      "selenium",
+      "load testing",
+      "cypress",
       "ischoolconnect"
     ],
     "category": "resume",
@@ -647,10 +871,10 @@
     "question": "Tell me about your Mobile Testing Scope",
     "answer": "I have not used Appium in a professional role, and I do not have verified professional mobile testing experience, so I won't claim it. My verified testing depth is web UI, API, and data layers: Playwright, Selenium, Cypress, Postman, and SQL validation. If mobile testing matters for your role, ask me directly and I'll give you a straight answer.",
     "keywords": [
+      "appium",
+      "scope",
       "testing",
       "mobile",
-      "scope",
-      "appium",
       "mobile testing scope"
     ],
     "category": "resume",
@@ -660,10 +884,10 @@
     "question": "What is your Mobile Testing Scope?",
     "answer": "I have not used Appium in a professional role, and I do not have verified professional mobile testing experience, so I won't claim it. My verified testing depth is web UI, API, and data layers: Playwright, Selenium, Cypress, Postman, and SQL validation. If mobile testing matters for your role, ask me directly and I'll give you a straight answer.",
     "keywords": [
+      "appium",
+      "scope",
       "testing",
       "mobile",
-      "scope",
-      "appium",
       "mobile testing scope"
     ],
     "category": "resume",
@@ -674,10 +898,10 @@
     "answer": "What is the neural network sentiment analysis paper? My experience page lists a conference paper titled \"Sentiment Analysis Using Neural Network: A New Approach\", published as an IEEE Conference Publication, IEEE Xplore document 8473049. The site card shows no authors or dates, so I can't give you more detail than the title and venue from verified sources.",
     "keywords": [
       "neural",
-      "paper",
-      "conference",
       "ieee",
+      "conference",
       "sentiment",
+      "paper",
       "sentiment analysis using neural network"
     ],
     "category": "resume",
@@ -688,10 +912,10 @@
     "answer": "What is the neural network sentiment analysis paper? My experience page lists a conference paper titled \"Sentiment Analysis Using Neural Network: A New Approach\", published as an IEEE Conference Publication, IEEE Xplore document 8473049. The site card shows no authors or dates, so I can't give you more detail than the title and venue from verified sources.",
     "keywords": [
       "neural",
-      "paper",
-      "conference",
       "ieee",
+      "conference",
       "sentiment",
+      "paper",
       "sentiment analysis using neural network"
     ],
     "category": "resume",
@@ -702,8 +926,8 @@
     "answer": "I have 4 years of JavaScript/TypeScript experience. Playwright with TypeScript is my primary automation stack. At Prudential I built and maintained the Playwright/TypeScript test infrastructure for advisor dashboards, using layered Page Object Model abstractions with custom fixtures for authentication, test data, and API state, with parallel execution in Docker containers. I also built two browser playgrounds around Playwright: one that generates tests and one that runs them live.",
     "keywords": [
       "playwright",
-      "automation",
       "typescript",
+      "automation",
       "fixtures",
       "playwright experience"
     ],
@@ -715,8 +939,8 @@
     "answer": "I have 4 years of JavaScript/TypeScript experience. Playwright with TypeScript is my primary automation stack. At Prudential I built and maintained the Playwright/TypeScript test infrastructure for advisor dashboards, using layered Page Object Model abstractions with custom fixtures for authentication, test data, and API state, with parallel execution in Docker containers. I also built two browser playgrounds around Playwright: one that generates tests and one that runs them live.",
     "keywords": [
       "playwright",
-      "automation",
       "typescript",
+      "automation",
       "fixtures",
       "playwright experience"
     ],
@@ -728,12 +952,12 @@
     "answer": "What was my role at Prudential? From July 2025 to August 2026 I was a Software Engineer in Test at Prudential Financial, where I built and maintained the Playwright/TypeScript test infrastructure for advisor dashboards managing annuity policies. The framework used layered Page Object Model abstractions with custom fixtures for authentication, test data, and API state. Regression coverage was around 85%.",
     "keywords": [
       "shift-left",
-      "sdet",
-      "playwright",
       "test infrastructure",
-      "shift",
+      "sdet",
       "mentoring",
       "prudential",
+      "shift",
+      "playwright",
       "left",
       "prudential financial"
     ],
@@ -745,12 +969,12 @@
     "answer": "What was my role at Prudential? From July 2025 to August 2026 I was a Software Engineer in Test at Prudential Financial, where I built and maintained the Playwright/TypeScript test infrastructure for advisor dashboards managing annuity policies. The framework used layered Page Object Model abstractions with custom fixtures for authentication, test data, and API state. Regression coverage was around 85%.",
     "keywords": [
       "shift-left",
-      "sdet",
-      "playwright",
       "test infrastructure",
-      "shift",
+      "sdet",
       "mentoring",
       "prudential",
+      "shift",
+      "playwright",
       "left",
       "prudential financial"
     ],
@@ -759,17 +983,17 @@
   },
   {
     "question": "Tell me about your Publications",
-    "answer": "Yes. My experience page lists five works under Research and Writing: a research paper on methods for sentiment analysis, a conference paper on sentiment analysis using neural networks, a literature study on decision tree pre-processing techniques for data mining, and two technology reviews, one on quantum computing and one on augmented reality. The site cards show no authors or dates, except that the sentiment analysis literature study is verifiably co-authored with Shiv Dhar, Suyog Pednekar, and Ashwini Save in VIVA-Tech IJRI, October 2018.",
+    "answer": "My experience page lists five works: a sentiment analysis literature study, a neural network sentiment analysis conference paper, a decision tree pre-processing literature study, and technology reviews on quantum computing and augmented reality. The sentiment analysis literature study was co-authored with Shiv Dhar, Suyog Pednekar, and Ashwini Save in VIVA-Tech IJRI, October 2018.",
     "keywords": [
-      "viva",
-      "tech",
-      "quantum",
-      "papers",
-      "ieee",
-      "publications",
-      "sentiment",
       "viva-tech",
+      "ieee",
+      "papers",
+      "viva",
       "research",
+      "publications",
+      "quantum",
+      "sentiment",
+      "tech",
       "publications"
     ],
     "category": "resume",
@@ -777,17 +1001,17 @@
   },
   {
     "question": "What is your Publications?",
-    "answer": "Yes. My experience page lists five works under Research and Writing: a research paper on methods for sentiment analysis, a conference paper on sentiment analysis using neural networks, a literature study on decision tree pre-processing techniques for data mining, and two technology reviews, one on quantum computing and one on augmented reality. The site cards show no authors or dates, except that the sentiment analysis literature study is verifiably co-authored with Shiv Dhar, Suyog Pednekar, and Ashwini Save in VIVA-Tech IJRI, October 2018.",
+    "answer": "My experience page lists five works: a sentiment analysis literature study, a neural network sentiment analysis conference paper, a decision tree pre-processing literature study, and technology reviews on quantum computing and augmented reality. The sentiment analysis literature study was co-authored with Shiv Dhar, Suyog Pednekar, and Ashwini Save in VIVA-Tech IJRI, October 2018.",
     "keywords": [
-      "viva",
-      "tech",
-      "quantum",
-      "papers",
-      "ieee",
-      "publications",
-      "sentiment",
       "viva-tech",
+      "ieee",
+      "papers",
+      "viva",
       "research",
+      "publications",
+      "quantum",
+      "sentiment",
+      "tech",
       "publications"
     ],
     "category": "resume",
@@ -797,10 +1021,10 @@
     "question": "Tell me about your Python Experience",
     "answer": "Python is one of my three primary languages. I use it for test automation, data processing, build scripts, and CLI tools. Examples: data generation and seeding scripts at Prudential, automation pipelines at UL Solutions, the embedding and knowledge pipeline behind this assistant, and Python diff and simulation engines running in the browser via Pyodide.",
     "keywords": [
-      "automation",
-      "data",
-      "python",
       "scripts",
+      "data",
+      "automation",
+      "python",
       "python experience"
     ],
     "category": "resume",
@@ -810,10 +1034,10 @@
     "question": "What is your Python Experience?",
     "answer": "Python is one of my three primary languages. I use it for test automation, data processing, build scripts, and CLI tools. Examples: data generation and seeding scripts at Prudential, automation pipelines at UL Solutions, the embedding and knowledge pipeline behind this assistant, and Python diff and simulation engines running in the browser via Pyodide.",
     "keywords": [
-      "automation",
-      "data",
-      "python",
       "scripts",
+      "data",
+      "automation",
+      "python",
       "python experience"
     ],
     "category": "resume",
@@ -823,13 +1047,13 @@
     "question": "Tell me about your Quantiphi",
     "answer": "From August 2018 to December 2019 I worked at Quantiphi, starting as an intern and moving to full-time Quality Analyst. It was my first QA role and the start of my career in test automation. I scaled the Selenium WebDriver suite from zero to 120+ test cases across 4 product lines, cutting manual regression cycle time by 40%, and remediated 80+ pre-launch UI defects before production releases.",
     "keywords": [
-      "defects",
-      "quantiphi",
-      "cross-browser",
-      "selenium",
-      "browser",
       "cross",
+      "quantiphi",
+      "selenium",
+      "defects",
       "intern",
+      "cross-browser",
+      "browser",
       "quantiphi"
     ],
     "category": "resume",
@@ -839,13 +1063,13 @@
     "question": "What is your Quantiphi?",
     "answer": "From August 2018 to December 2019 I worked at Quantiphi, starting as an intern and moving to full-time Quality Analyst. It was my first QA role and the start of my career in test automation. I scaled the Selenium WebDriver suite from zero to 120+ test cases across 4 product lines, cutting manual regression cycle time by 40%, and remediated 80+ pre-launch UI defects before production releases.",
     "keywords": [
-      "defects",
-      "quantiphi",
-      "cross-browser",
-      "selenium",
-      "browser",
       "cross",
+      "quantiphi",
+      "selenium",
+      "defects",
       "intern",
+      "cross-browser",
+      "browser",
       "quantiphi"
     ],
     "category": "resume",
@@ -855,11 +1079,11 @@
     "question": "Tell me about your React and Frontend",
     "answer": "I build frontends with React, Tailwind CSS, Vite, and the Canvas API, and I use Node-based tooling with TypeScript. All of my portfolio playgrounds are React and TypeScript apps, and my portfolio site lists React and Node.js on the dev side. My primary professional depth is in test automation and delivery rather than product frontend development. I've built interactive demos that run Python in the browser via Pyodide and SQL engines via DuckDB-WASM.",
     "keywords": [
-      "tailwind",
-      "vite",
       "frontend",
+      "tailwind",
       "nodejs",
       "react",
+      "vite",
       "react and frontend"
     ],
     "category": "resume",
@@ -869,11 +1093,11 @@
     "question": "What is your React and Frontend?",
     "answer": "I build frontends with React, Tailwind CSS, Vite, and the Canvas API, and I use Node-based tooling with TypeScript. All of my portfolio playgrounds are React and TypeScript apps, and my portfolio site lists React and Node.js on the dev side. My primary professional depth is in test automation and delivery rather than product frontend development. I've built interactive demos that run Python in the browser via Pyodide and SQL engines via DuckDB-WASM.",
     "keywords": [
-      "tailwind",
-      "vite",
       "frontend",
+      "tailwind",
       "nodejs",
       "react",
+      "vite",
       "react and frontend"
     ],
     "category": "resume",
@@ -884,10 +1108,10 @@
     "answer": "I automated SAR testing for wireless certification across about 50 devices per week in an accredited compliance lab, standardizing manual spreadsheet tracking. The SAR testing work was part of my role as a QA and Automation Engineer at UL Solutions, from July 2024 to June 2025, where I worked on regulatory compliance testing.",
     "keywords": [
       "sar",
-      "testing",
       "ul",
-      "certification",
       "wireless",
+      "testing",
+      "certification",
       "sar testing"
     ],
     "category": "resume",
@@ -898,10 +1122,10 @@
     "answer": "I automated SAR testing for wireless certification across about 50 devices per week in an accredited compliance lab, standardizing manual spreadsheet tracking. The SAR testing work was part of my role as a QA and Automation Engineer at UL Solutions, from July 2024 to June 2025, where I worked on regulatory compliance testing.",
     "keywords": [
       "sar",
-      "testing",
       "ul",
-      "certification",
       "wireless",
+      "testing",
+      "certification",
       "sar testing"
     ],
     "category": "resume",
@@ -909,12 +1133,12 @@
   },
   {
     "question": "Tell me about your Selenium and Cypress",
-    "answer": "I used Selenium WebDriver from the start of my career: scaling the Quantiphi suite from zero to 120+ test cases, and building the Selenium and Cypress framework at iSchoolConnect. I also wrote the Selenium suites that caught regressions before production, as noted on my portfolio site. At iSchoolConnect I built the Selenium and Cypress automation framework on Page Object Model with Postman API regression suites, which moved releases from biweekly to weekly. The AI Test Generator also exports generated tests to Cypress format.",
+    "answer": "I used Selenium WebDriver from the start of my career, scaling the Quantiphi suite from zero to 120+ test cases. At iSchoolConnect, I built the Selenium and Cypress framework using Page Object Model with Postman API regression suites, moving releases from biweekly to weekly. The AI Test Generator also exports generated tests to Cypress format.",
     "keywords": [
+      "cypress",
       "selenium",
       "framework",
       "webdriver",
-      "cypress",
       "selenium and cypress"
     ],
     "category": "resume",
@@ -922,12 +1146,12 @@
   },
   {
     "question": "What is your Selenium and Cypress?",
-    "answer": "I used Selenium WebDriver from the start of my career: scaling the Quantiphi suite from zero to 120+ test cases, and building the Selenium and Cypress framework at iSchoolConnect. I also wrote the Selenium suites that caught regressions before production, as noted on my portfolio site. At iSchoolConnect I built the Selenium and Cypress automation framework on Page Object Model with Postman API regression suites, which moved releases from biweekly to weekly. The AI Test Generator also exports generated tests to Cypress format.",
+    "answer": "I used Selenium WebDriver from the start of my career, scaling the Quantiphi suite from zero to 120+ test cases. At iSchoolConnect, I built the Selenium and Cypress framework using Page Object Model with Postman API regression suites, moving releases from biweekly to weekly. The AI Test Generator also exports generated tests to Cypress format.",
     "keywords": [
+      "cypress",
       "selenium",
       "framework",
       "webdriver",
-      "cypress",
       "selenium and cypress"
     ],
     "category": "resume",
@@ -937,21 +1161,21 @@
     "question": "Tell me about your Technical Skills",
     "answer": "My primary languages are Python, SQL, and TypeScript. I have 4 years of JavaScript/TypeScript experience. Python handles test automation, data processing, build scripts, and CLI tools. SQL is for data validation against production and test databases. TypeScript covers the frontend: React components, Playwright test suites, and Node-based tooling. The split follows the job: Python for data and pipelines, TypeScript for the browser and the test framework, and SQL alongside both for data validation.",
     "keywords": [
-      "cypress",
-      "playwright",
-      "kafka",
+      "jira",
+      "skills",
+      "typescript",
+      "aws",
+      "api",
+      "react",
       "sql",
+      "scrum",
       "python",
       "selenium",
-      "jira",
-      "api",
-      "skills",
-      "scrum",
-      "react",
-      "docker",
-      "aws",
-      "typescript",
       "appium",
+      "cypress",
+      "docker",
+      "playwright",
+      "kafka",
       "technical skills"
     ],
     "category": "resume",
@@ -961,21 +1185,21 @@
     "question": "What is your Technical Skills?",
     "answer": "My primary languages are Python, SQL, and TypeScript. I have 4 years of JavaScript/TypeScript experience. Python handles test automation, data processing, build scripts, and CLI tools. SQL is for data validation against production and test databases. TypeScript covers the frontend: React components, Playwright test suites, and Node-based tooling. The split follows the job: Python for data and pipelines, TypeScript for the browser and the test framework, and SQL alongside both for data validation.",
     "keywords": [
-      "cypress",
-      "playwright",
-      "kafka",
+      "jira",
+      "skills",
+      "typescript",
+      "aws",
+      "api",
+      "react",
       "sql",
+      "scrum",
       "python",
       "selenium",
-      "jira",
-      "api",
-      "skills",
-      "scrum",
-      "react",
-      "docker",
-      "aws",
-      "typescript",
       "appium",
+      "cypress",
+      "docker",
+      "playwright",
+      "kafka",
       "technical skills"
     ],
     "category": "resume",
@@ -986,8 +1210,8 @@
     "answer": "SQL is one of my primary languages, used for data validation against production and test databases. At Prudential I wrote SQL queries against account and policy databases to validate downstream state, and at UL Solutions I built Python and SQL automation pipelines for compliance data workflows. I also built a browser-based SQL workbench backed by DuckDB-WASM that supports window functions, CTEs, aggregations, and joins.",
     "keywords": [
       "database",
-      "sql",
       "duckdb",
+      "sql",
       "validation",
       "sql experience"
     ],
@@ -999,8 +1223,8 @@
     "answer": "SQL is one of my primary languages, used for data validation against production and test databases. At Prudential I wrote SQL queries against account and policy databases to validate downstream state, and at UL Solutions I built Python and SQL automation pipelines for compliance data workflows. I also built a browser-based SQL workbench backed by DuckDB-WASM that supports window functions, CTEs, aggregations, and joins.",
     "keywords": [
       "database",
-      "sql",
       "duckdb",
+      "sql",
       "validation",
       "sql experience"
     ],
@@ -1011,12 +1235,12 @@
     "question": "Tell me about your Mentoring and Coordination",
     "answer": "I coordinated a 6-person QA team at iSchoolConnect, where I was a Product Quality Specialist II, on a platform serving 500K+ students, covering test planning, regression coverage, defect triage, and release readiness. Coordination was not a formal management title.",
     "keywords": [
-      "triage",
       "team",
-      "planning",
       "coordination",
       "ischoolconnect",
       "mentoring",
+      "planning",
+      "triage",
       "mentoring and coordination"
     ],
     "category": "resume",
@@ -1026,12 +1250,12 @@
     "question": "What is your Mentoring and Coordination?",
     "answer": "I coordinated a 6-person QA team at iSchoolConnect, where I was a Product Quality Specialist II, on a platform serving 500K+ students, covering test planning, regression coverage, defect triage, and release readiness. Coordination was not a formal management title.",
     "keywords": [
-      "triage",
       "team",
-      "planning",
       "coordination",
       "ischoolconnect",
       "mentoring",
+      "planning",
+      "triage",
       "mentoring and coordination"
     ],
     "category": "resume",
@@ -1041,13 +1265,13 @@
     "question": "Tell me about your UL Solutions",
     "answer": "From July 2024 to June 2025 I was a QA and Automation Engineer at UL Solutions. I built Python and SQL automation pipelines for regulatory compliance data workflows, replacing roughly 50 hours a week of manual processing. I also built custom reporting tooling for regulatory audit tracking that cut audit report turnaround from 3 days to about 4 hours.",
     "keywords": [
-      "compliance",
       "sar",
-      "testing",
+      "compliance",
       "ul",
       "pipelines",
-      "automation",
       "audit",
+      "testing",
+      "automation",
       "ul solutions"
     ],
     "category": "resume",
@@ -1057,13 +1281,13 @@
     "question": "What is your UL Solutions?",
     "answer": "From July 2024 to June 2025 I was a QA and Automation Engineer at UL Solutions. I built Python and SQL automation pipelines for regulatory compliance data workflows, replacing roughly 50 hours a week of manual processing. I also built custom reporting tooling for regulatory audit tracking that cut audit report turnaround from 3 days to about 4 hours.",
     "keywords": [
-      "compliance",
       "sar",
-      "testing",
+      "compliance",
       "ul",
       "pipelines",
-      "automation",
       "audit",
+      "testing",
+      "automation",
       "ul solutions"
     ],
     "category": "resume",
@@ -1073,13 +1297,13 @@
     "question": "Tell me about your Methods for Sentiment Analysis Paper",
     "answer": "\"Methods for Sentiment Analysis: A Literature Study\" was published in VIVA-Tech IJRI, Volume 1, Issue 1, Article 8, pages 1-8, in October 2018, DOI 10.11242/viva-tech.01.01.08. The authors are Shiv Dhar, Suyog Pednekar, Kishan Borad, and Ashwini Save. Its keywords are Machine Learning, Sentiment Analysis, CNN, analysis, AI, SVM, and NLP. It is listed as a research paper on my experience page.",
     "keywords": [
-      "paper",
-      "viva",
-      "tech",
-      "doi",
-      "sentiment",
       "viva-tech",
+      "doi",
+      "viva",
       "research",
+      "sentiment",
+      "tech",
+      "paper",
       "methods for sentiment analysis paper"
     ],
     "category": "resume",
@@ -1089,13 +1313,13 @@
     "question": "What is your Methods for Sentiment Analysis Paper?",
     "answer": "\"Methods for Sentiment Analysis: A Literature Study\" was published in VIVA-Tech IJRI, Volume 1, Issue 1, Article 8, pages 1-8, in October 2018, DOI 10.11242/viva-tech.01.01.08. The authors are Shiv Dhar, Suyog Pednekar, Kishan Borad, and Ashwini Save. Its keywords are Machine Learning, Sentiment Analysis, CNN, analysis, AI, SVM, and NLP. It is listed as a research paper on my experience page.",
     "keywords": [
-      "paper",
-      "viva",
-      "tech",
-      "doi",
-      "sentiment",
       "viva-tech",
+      "doi",
+      "viva",
       "research",
+      "sentiment",
+      "tech",
+      "paper",
       "methods for sentiment analysis paper"
     ],
     "category": "resume",
@@ -1106,13 +1330,13 @@
     "answer": "This chatbot is the AI Portfolio Assistant, a browser-based chatbot that answers questions about my experience, projects, and skills. It runs a small language model (Phi-3) entirely in your browser and grounds every answer in a fixed knowledge base about my background. Question text is logged server-side to improve answers; answers and IP addresses are not stored.",
     "keywords": [
       "chatbot",
-      "wasm",
-      "webgpu",
-      "browser",
-      "rag",
       "ai",
+      "rag",
+      "wasm",
       "llm",
       "transformers",
+      "webgpu",
+      "browser",
       "ai portfolio assistant"
     ],
     "category": "projects",
@@ -1123,13 +1347,13 @@
     "answer": "This chatbot is the AI Portfolio Assistant, a browser-based chatbot that answers questions about my experience, projects, and skills. It runs a small language model (Phi-3) entirely in your browser and grounds every answer in a fixed knowledge base about my background. Question text is logged server-side to improve answers; answers and IP addresses are not stored.",
     "keywords": [
       "chatbot",
-      "wasm",
-      "webgpu",
-      "browser",
-      "rag",
       "ai",
+      "rag",
+      "wasm",
       "llm",
       "transformers",
+      "webgpu",
+      "browser",
       "ai portfolio assistant"
     ],
     "category": "projects",
@@ -1140,13 +1364,13 @@
     "answer": "This chatbot is the AI Portfolio Assistant, a browser-based chatbot that answers questions about my experience, projects, and skills. It runs a small language model (Phi-3) entirely in your browser and grounds every answer in a fixed knowledge base about my background. Question text is logged server-side to improve answers; answers and IP addresses are not stored.",
     "keywords": [
       "chatbot",
-      "wasm",
-      "webgpu",
-      "browser",
-      "rag",
       "ai",
+      "rag",
+      "wasm",
       "llm",
       "transformers",
+      "webgpu",
+      "browser",
       "ai portfolio assistant"
     ],
     "category": "projects",
@@ -1156,14 +1380,14 @@
     "question": "Tell me about AI Test Generator",
     "answer": "The AI Test Generator lets you describe what to test in plain English or record your clicks, then an in-browser LLM writes categorized test code, runs it live against a sandbox, and exports to Playwright or Cypress format. The model runs entirely on your device via WebGPU. Unlike the Test Runner Playground, which executes tests you write against a demo shop, this tool writes the test code for you.",
     "keywords": [
+      "ai",
+      "webllm",
+      "nlp",
+      "generator",
+      "webgpu",
       "cypress",
       "playwright",
       "test",
-      "webgpu",
-      "nlp",
-      "webllm",
-      "generator",
-      "ai",
       "ai test generator"
     ],
     "category": "projects",
@@ -1173,14 +1397,14 @@
     "question": "What is AI Test Generator?",
     "answer": "The AI Test Generator lets you describe what to test in plain English or record your clicks, then an in-browser LLM writes categorized test code, runs it live against a sandbox, and exports to Playwright or Cypress format. The model runs entirely on your device via WebGPU. Unlike the Test Runner Playground, which executes tests you write against a demo shop, this tool writes the test code for you.",
     "keywords": [
+      "ai",
+      "webllm",
+      "nlp",
+      "generator",
+      "webgpu",
       "cypress",
       "playwright",
       "test",
-      "webgpu",
-      "nlp",
-      "webllm",
-      "generator",
-      "ai",
       "ai test generator"
     ],
     "category": "projects",
@@ -1190,14 +1414,14 @@
     "question": "How does AI Test Generator work?",
     "answer": "The AI Test Generator lets you describe what to test in plain English or record your clicks, then an in-browser LLM writes categorized test code, runs it live against a sandbox, and exports to Playwright or Cypress format. The model runs entirely on your device via WebGPU. Unlike the Test Runner Playground, which executes tests you write against a demo shop, this tool writes the test code for you.",
     "keywords": [
+      "ai",
+      "webllm",
+      "nlp",
+      "generator",
+      "webgpu",
       "cypress",
       "playwright",
       "test",
-      "webgpu",
-      "nlp",
-      "webllm",
-      "generator",
-      "ai",
       "ai test generator"
     ],
     "category": "projects",
@@ -1207,16 +1431,16 @@
     "question": "Tell me about Event-Stream Playground",
     "answer": "The Event-Stream Playground is a living diagram of a Kafka-style event streaming system. You can produce event bursts, pause consumers, watch partition lag grow in real time, kill a service and see retries kick in \u2014 all visualized on an animated canvas.",
     "keywords": [
-      "real-time",
-      "kafka",
-      "stream",
       "real",
-      "time",
+      "stream",
       "streaming",
-      "event-stream",
-      "event",
-      "events",
+      "real-time",
       "playground",
+      "event",
+      "event-stream",
+      "events",
+      "kafka",
+      "time",
       "event-stream playground"
     ],
     "category": "projects",
@@ -1226,16 +1450,16 @@
     "question": "What is Event-Stream Playground?",
     "answer": "The Event-Stream Playground is a living diagram of a Kafka-style event streaming system. You can produce event bursts, pause consumers, watch partition lag grow in real time, kill a service and see retries kick in \u2014 all visualized on an animated canvas.",
     "keywords": [
-      "real-time",
-      "kafka",
-      "stream",
       "real",
-      "time",
+      "stream",
       "streaming",
-      "event-stream",
-      "event",
-      "events",
+      "real-time",
       "playground",
+      "event",
+      "event-stream",
+      "events",
+      "kafka",
+      "time",
       "event-stream playground"
     ],
     "category": "projects",
@@ -1245,16 +1469,16 @@
     "question": "How does Event-Stream Playground work?",
     "answer": "The Event-Stream Playground is a living diagram of a Kafka-style event streaming system. You can produce event bursts, pause consumers, watch partition lag grow in real time, kill a service and see retries kick in \u2014 all visualized on an animated canvas.",
     "keywords": [
-      "real-time",
-      "kafka",
-      "stream",
       "real",
-      "time",
+      "stream",
       "streaming",
-      "event-stream",
-      "event",
-      "events",
+      "real-time",
       "playground",
+      "event",
+      "event-stream",
+      "events",
+      "kafka",
+      "time",
       "event-stream playground"
     ],
     "category": "projects",
@@ -1264,13 +1488,13 @@
     "question": "Tell me about Release Readiness Dashboard",
     "answer": "One screen for the ship decision. Coverage, defects, performance and rollback readiness roll into a score out of 100 with a Go, Conditional Go or No-Go call, preset on published DORA 2024, Google and Capers Jones data.",
     "keywords": [
-      "vite",
-      "vitest",
+      "release-readiness",
+      "typescript",
       "release",
       "react",
       "readiness",
-      "typescript",
-      "release-readiness",
+      "vite",
+      "vitest",
       "release readiness dashboard"
     ],
     "category": "projects",
@@ -1280,13 +1504,13 @@
     "question": "What is Release Readiness Dashboard?",
     "answer": "One screen for the ship decision. Coverage, defects, performance and rollback readiness roll into a score out of 100 with a Go, Conditional Go or No-Go call, preset on published DORA 2024, Google and Capers Jones data.",
     "keywords": [
-      "vite",
-      "vitest",
+      "release-readiness",
+      "typescript",
       "release",
       "react",
       "readiness",
-      "typescript",
-      "release-readiness",
+      "vite",
+      "vitest",
       "release readiness dashboard"
     ],
     "category": "projects",
@@ -1296,13 +1520,13 @@
     "question": "How does Release Readiness Dashboard work?",
     "answer": "One screen for the ship decision. Coverage, defects, performance and rollback readiness roll into a score out of 100 with a Go, Conditional Go or No-Go call, preset on published DORA 2024, Google and Capers Jones data.",
     "keywords": [
-      "vite",
-      "vitest",
+      "release-readiness",
+      "typescript",
       "release",
       "react",
       "readiness",
-      "typescript",
-      "release-readiness",
+      "vite",
+      "vitest",
       "release readiness dashboard"
     ],
     "category": "projects",
@@ -1312,14 +1536,14 @@
     "question": "Tell me about SQL Analytics Workbench",
     "answer": "The SQL Analytics Workbench is a browser-based SQL editor backed by DuckDB compiled to WebAssembly. You write queries against a preloaded dataset and get instant results rendered as tables or charts \u2014 no backend, no database server, nothing to install. It includes three built-in datasets: e-commerce, GitHub activity, and weather stations. Results appear in sortable tables and can be visualized with six chart types.",
     "keywords": [
-      "database",
-      "workbench",
+      "duckdb",
+      "data",
       "query",
       "wasm",
       "sql",
-      "duckdb",
-      "data",
+      "workbench",
       "analytics",
+      "database",
       "sql analytics workbench"
     ],
     "category": "projects",
@@ -1329,14 +1553,14 @@
     "question": "What is SQL Analytics Workbench?",
     "answer": "The SQL Analytics Workbench is a browser-based SQL editor backed by DuckDB compiled to WebAssembly. You write queries against a preloaded dataset and get instant results rendered as tables or charts \u2014 no backend, no database server, nothing to install. It includes three built-in datasets: e-commerce, GitHub activity, and weather stations. Results appear in sortable tables and can be visualized with six chart types.",
     "keywords": [
-      "database",
-      "workbench",
+      "duckdb",
+      "data",
       "query",
       "wasm",
       "sql",
-      "duckdb",
-      "data",
+      "workbench",
       "analytics",
+      "database",
       "sql analytics workbench"
     ],
     "category": "projects",
@@ -1346,14 +1570,14 @@
     "question": "How does SQL Analytics Workbench work?",
     "answer": "The SQL Analytics Workbench is a browser-based SQL editor backed by DuckDB compiled to WebAssembly. You write queries against a preloaded dataset and get instant results rendered as tables or charts \u2014 no backend, no database server, nothing to install. It includes three built-in datasets: e-commerce, GitHub activity, and weather stations. Results appear in sortable tables and can be visualized with six chart types.",
     "keywords": [
-      "database",
-      "workbench",
+      "duckdb",
+      "data",
       "query",
       "wasm",
       "sql",
-      "duckdb",
-      "data",
+      "workbench",
       "analytics",
+      "database",
       "sql analytics workbench"
     ],
     "category": "projects",
@@ -1361,15 +1585,15 @@
   },
   {
     "question": "Tell me about Test Runner Playground",
-    "answer": "The Test Runner Playground is an interactive web app where you can write Playwright-style tests against a live demo shop and watch every step execute in real time. It highlights elements as they're found, shows assertion results inline, and generates a full HTML report when the run completes. It includes 12 pre-written tests covering shop flows, and runs produce downloadable HTML reports and video recordings. Unlike the AI Test Generator, which writes test code from descriptions or recorded clicks, this playground executes tests you write.",
+    "answer": "The Test Runner Playground lets you write Playwright-style tests against a live demo shop and watch every step execute in real time. It highlights elements, shows assertion results inline, and generates a full HTML report. It includes 12 pre-written tests, downloadable reports, and video recordings. Unlike the AI Test Generator, it executes tests you write rather than writing test code for you.",
     "keywords": [
-      "test-runner",
-      "demo",
       "sandbox",
+      "test-runner",
+      "runner",
+      "demo",
+      "testing",
       "playwright",
       "test",
-      "testing",
-      "runner",
       "automation",
       "test runner playground"
     ],
@@ -1378,15 +1602,15 @@
   },
   {
     "question": "What is Test Runner Playground?",
-    "answer": "The Test Runner Playground is an interactive web app where you can write Playwright-style tests against a live demo shop and watch every step execute in real time. It highlights elements as they're found, shows assertion results inline, and generates a full HTML report when the run completes. It includes 12 pre-written tests covering shop flows, and runs produce downloadable HTML reports and video recordings. Unlike the AI Test Generator, which writes test code from descriptions or recorded clicks, this playground executes tests you write.",
+    "answer": "The Test Runner Playground lets you write Playwright-style tests against a live demo shop and watch every step execute in real time. It highlights elements, shows assertion results inline, and generates a full HTML report. It includes 12 pre-written tests, downloadable reports, and video recordings. Unlike the AI Test Generator, it executes tests you write rather than writing test code for you.",
     "keywords": [
-      "test-runner",
-      "demo",
       "sandbox",
+      "test-runner",
+      "runner",
+      "demo",
+      "testing",
       "playwright",
       "test",
-      "testing",
-      "runner",
       "automation",
       "test runner playground"
     ],
@@ -1395,15 +1619,15 @@
   },
   {
     "question": "How does Test Runner Playground work?",
-    "answer": "The Test Runner Playground is an interactive web app where you can write Playwright-style tests against a live demo shop and watch every step execute in real time. It highlights elements as they're found, shows assertion results inline, and generates a full HTML report when the run completes. It includes 12 pre-written tests covering shop flows, and runs produce downloadable HTML reports and video recordings. Unlike the AI Test Generator, which writes test code from descriptions or recorded clicks, this playground executes tests you write.",
+    "answer": "The Test Runner Playground lets you write Playwright-style tests against a live demo shop and watch every step execute in real time. It highlights elements, shows assertion results inline, and generates a full HTML report. It includes 12 pre-written tests, downloadable reports, and video recordings. Unlike the AI Test Generator, it executes tests you write rather than writing test code for you.",
     "keywords": [
-      "test-runner",
-      "demo",
       "sandbox",
+      "test-runner",
+      "runner",
+      "demo",
+      "testing",
       "playwright",
       "test",
-      "testing",
-      "runner",
       "automation",
       "test runner playground"
     ],
@@ -1414,16 +1638,16 @@
     "question": "Tell me about Visual Regression Lab",
     "answer": "The Visual Regression Lab lets you compare two builds of the same UI pixel by pixel. You select a scenario, the tool renders baseline and candidate versions in hidden iframes, captures them to canvas, and runs a Python-powered diff algorithm (PIL/Pillow via Pyodide) to produce a highlighted diff image with a pass/fail gate.",
     "keywords": [
-      "visual",
-      "canvas",
-      "diff",
-      "pixel-diff",
-      "python",
       "regression",
+      "visual",
+      "python",
+      "canvas",
       "testing",
-      "visual-regression",
+      "pixel-diff",
       "pixel",
       "pil",
+      "visual-regression",
+      "diff",
       "visual regression lab"
     ],
     "category": "projects",
@@ -1433,16 +1657,16 @@
     "question": "What is Visual Regression Lab?",
     "answer": "The Visual Regression Lab lets you compare two builds of the same UI pixel by pixel. You select a scenario, the tool renders baseline and candidate versions in hidden iframes, captures them to canvas, and runs a Python-powered diff algorithm (PIL/Pillow via Pyodide) to produce a highlighted diff image with a pass/fail gate.",
     "keywords": [
-      "visual",
-      "canvas",
-      "diff",
-      "pixel-diff",
-      "python",
       "regression",
+      "visual",
+      "python",
+      "canvas",
       "testing",
-      "visual-regression",
+      "pixel-diff",
       "pixel",
       "pil",
+      "visual-regression",
+      "diff",
       "visual regression lab"
     ],
     "category": "projects",
@@ -1452,16 +1676,16 @@
     "question": "How does Visual Regression Lab work?",
     "answer": "The Visual Regression Lab lets you compare two builds of the same UI pixel by pixel. You select a scenario, the tool renders baseline and candidate versions in hidden iframes, captures them to canvas, and runs a Python-powered diff algorithm (PIL/Pillow via Pyodide) to produce a highlighted diff image with a pass/fail gate.",
     "keywords": [
-      "visual",
-      "canvas",
-      "diff",
-      "pixel-diff",
-      "python",
       "regression",
+      "visual",
+      "python",
+      "canvas",
       "testing",
-      "visual-regression",
+      "pixel-diff",
       "pixel",
       "pil",
+      "visual-regression",
+      "diff",
       "visual regression lab"
     ],
     "category": "projects",
@@ -1469,14 +1693,14 @@
   },
   {
     "question": "Tell me about AI Document Intelligence",
-    "answer": "AI Document Intelligence is a browser-based document intelligence wizard that runs OCR, named entity recognition, and document classification entirely in the browser, with zero backend. You upload a document and walk through OCR, entity recognition, and classification steps. It is not one of the six projects featured on my portfolio site.",
+    "answer": "AI Document Intelligence is a browser-based document intelligence wizard that runs OCR, named entity recognition, and document classification entirely in the browser, with zero backend. You upload a document and walk through OCR, entity recognition, and classification steps. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "ocr",
-      "tesseract",
-      "classification",
-      "document",
       "ner",
       "transformers",
+      "classification",
+      "ocr",
+      "document",
+      "tesseract",
       "ai document intelligence"
     ],
     "category": "projects",
@@ -1484,14 +1708,14 @@
   },
   {
     "question": "What is AI Document Intelligence?",
-    "answer": "AI Document Intelligence is a browser-based document intelligence wizard that runs OCR, named entity recognition, and document classification entirely in the browser, with zero backend. You upload a document and walk through OCR, entity recognition, and classification steps. It is not one of the six projects featured on my portfolio site.",
+    "answer": "AI Document Intelligence is a browser-based document intelligence wizard that runs OCR, named entity recognition, and document classification entirely in the browser, with zero backend. You upload a document and walk through OCR, entity recognition, and classification steps. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "ocr",
-      "tesseract",
-      "classification",
-      "document",
       "ner",
       "transformers",
+      "classification",
+      "ocr",
+      "document",
+      "tesseract",
       "ai document intelligence"
     ],
     "category": "projects",
@@ -1499,14 +1723,14 @@
   },
   {
     "question": "How does AI Document Intelligence work?",
-    "answer": "AI Document Intelligence is a browser-based document intelligence wizard that runs OCR, named entity recognition, and document classification entirely in the browser, with zero backend. You upload a document and walk through OCR, entity recognition, and classification steps. It is not one of the six projects featured on my portfolio site.",
+    "answer": "AI Document Intelligence is a browser-based document intelligence wizard that runs OCR, named entity recognition, and document classification entirely in the browser, with zero backend. You upload a document and walk through OCR, entity recognition, and classification steps. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "ocr",
-      "tesseract",
-      "classification",
-      "document",
       "ner",
       "transformers",
+      "classification",
+      "ocr",
+      "document",
+      "tesseract",
       "ai document intelligence"
     ],
     "category": "projects",
@@ -1514,17 +1738,17 @@
   },
   {
     "question": "Tell me about Bug Hunt Playground",
-    "answer": "Bug Hunt: Manual vs Automated is a playground that runs accessibility, functional, and visual probes against demo scenarios, showing what manual testing and automated probing each catch. It presents bug lists, pins, tooltips, and a report card. It is not one of the six projects featured on my portfolio site.",
+    "answer": "Bug Hunt: Manual vs Automated is a playground that runs accessibility, functional, and visual probes against demo scenarios, showing what manual testing and automated probing each catch. It presents bug lists, pins, tooltips, and a report card. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "hunt",
-      "probes",
-      "core",
-      "manual",
-      "accessibility",
+      "axe",
       "axe-core",
       "bug",
       "bug-hunt",
-      "axe",
+      "manual",
+      "hunt",
+      "core",
+      "probes",
+      "accessibility",
       "automated",
       "bug hunt playground"
     ],
@@ -1533,17 +1757,17 @@
   },
   {
     "question": "What is Bug Hunt Playground?",
-    "answer": "Bug Hunt: Manual vs Automated is a playground that runs accessibility, functional, and visual probes against demo scenarios, showing what manual testing and automated probing each catch. It presents bug lists, pins, tooltips, and a report card. It is not one of the six projects featured on my portfolio site.",
+    "answer": "Bug Hunt: Manual vs Automated is a playground that runs accessibility, functional, and visual probes against demo scenarios, showing what manual testing and automated probing each catch. It presents bug lists, pins, tooltips, and a report card. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "hunt",
-      "probes",
-      "core",
-      "manual",
-      "accessibility",
+      "axe",
       "axe-core",
       "bug",
       "bug-hunt",
-      "axe",
+      "manual",
+      "hunt",
+      "core",
+      "probes",
+      "accessibility",
       "automated",
       "bug hunt playground"
     ],
@@ -1552,17 +1776,17 @@
   },
   {
     "question": "How does Bug Hunt Playground work?",
-    "answer": "Bug Hunt: Manual vs Automated is a playground that runs accessibility, functional, and visual probes against demo scenarios, showing what manual testing and automated probing each catch. It presents bug lists, pins, tooltips, and a report card. It is not one of the six projects featured on my portfolio site.",
+    "answer": "Bug Hunt: Manual vs Automated is a playground that runs accessibility, functional, and visual probes against demo scenarios, showing what manual testing and automated probing each catch. It presents bug lists, pins, tooltips, and a report card. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "hunt",
-      "probes",
-      "core",
-      "manual",
-      "accessibility",
+      "axe",
       "axe-core",
       "bug",
       "bug-hunt",
-      "axe",
+      "manual",
+      "hunt",
+      "core",
+      "probes",
+      "accessibility",
       "automated",
       "bug hunt playground"
     ],
@@ -1571,14 +1795,14 @@
   },
   {
     "question": "Tell me about Kanha",
-    "answer": "Kanha is a desktop-style AI assistant web app, titled ZARVIS, with a boot sequence, desktop, window manager, dock, and app registry. It is an AI assistant presented as a working desktop operating system in the browser. It is not one of the six projects featured on my portfolio site.",
+    "answer": "Kanha is a desktop-style AI assistant web app, titled ZARVIS, with a boot sequence, desktop, window manager, dock, and app registry. It is an AI assistant presented as a working desktop operating system in the browser. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "zarvis",
-      "desktop",
       "kanha",
+      "providers",
       "assistant",
       "llm",
-      "providers",
+      "desktop",
+      "zarvis",
       "voice",
       "kanha"
     ],
@@ -1587,14 +1811,14 @@
   },
   {
     "question": "What is Kanha?",
-    "answer": "Kanha is a desktop-style AI assistant web app, titled ZARVIS, with a boot sequence, desktop, window manager, dock, and app registry. It is an AI assistant presented as a working desktop operating system in the browser. It is not one of the six projects featured on my portfolio site.",
+    "answer": "Kanha is a desktop-style AI assistant web app, titled ZARVIS, with a boot sequence, desktop, window manager, dock, and app registry. It is an AI assistant presented as a working desktop operating system in the browser. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "zarvis",
-      "desktop",
       "kanha",
+      "providers",
       "assistant",
       "llm",
-      "providers",
+      "desktop",
+      "zarvis",
       "voice",
       "kanha"
     ],
@@ -1603,14 +1827,14 @@
   },
   {
     "question": "How does Kanha work?",
-    "answer": "Kanha is a desktop-style AI assistant web app, titled ZARVIS, with a boot sequence, desktop, window manager, dock, and app registry. It is an AI assistant presented as a working desktop operating system in the browser. It is not one of the six projects featured on my portfolio site.",
+    "answer": "Kanha is a desktop-style AI assistant web app, titled ZARVIS, with a boot sequence, desktop, window manager, dock, and app registry. It is an AI assistant presented as a working desktop operating system in the browser. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "zarvis",
-      "desktop",
       "kanha",
+      "providers",
       "assistant",
       "llm",
-      "providers",
+      "desktop",
+      "zarvis",
       "voice",
       "kanha"
     ],
@@ -1619,15 +1843,15 @@
   },
   {
     "question": "Tell me about Projects Overview",
-    "answer": "My portfolio site features seven projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, the AI Test Generator, and the Release Readiness Dashboard. I have built eleven public project repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They run client-side in the browser and are all public on my GitHub. Questions to the AI Portfolio Assistant are logged anonymously to improve answers. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
+    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system. Questions to the assistant are logged anonymously to improve answers.",
     "keywords": [
-      "demos",
-      "oldest",
-      "overview",
       "newest",
       "flagship",
-      "portfolio",
       "projects",
+      "overview",
+      "portfolio",
+      "oldest",
+      "demos",
       "projects overview"
     ],
     "category": "projects",
@@ -1635,15 +1859,15 @@
   },
   {
     "question": "What is Projects Overview?",
-    "answer": "My portfolio site features seven projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, the AI Test Generator, and the Release Readiness Dashboard. I have built eleven public project repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They run client-side in the browser and are all public on my GitHub. Questions to the AI Portfolio Assistant are logged anonymously to improve answers. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
+    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system. Questions to the assistant are logged anonymously to improve answers.",
     "keywords": [
-      "demos",
-      "oldest",
-      "overview",
       "newest",
       "flagship",
-      "portfolio",
       "projects",
+      "overview",
+      "portfolio",
+      "oldest",
+      "demos",
       "projects overview"
     ],
     "category": "projects",
@@ -1651,15 +1875,15 @@
   },
   {
     "question": "How does Projects Overview work?",
-    "answer": "My portfolio site features seven projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, the AI Test Generator, and the Release Readiness Dashboard. I have built eleven public project repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They run client-side in the browser and are all public on my GitHub. Questions to the AI Portfolio Assistant are logged anonymously to improve answers. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
+    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system. Questions to the assistant are logged anonymously to improve answers.",
     "keywords": [
-      "demos",
-      "oldest",
-      "overview",
       "newest",
       "flagship",
-      "portfolio",
       "projects",
+      "overview",
+      "portfolio",
+      "oldest",
+      "demos",
       "projects overview"
     ],
     "category": "projects",
@@ -1667,12 +1891,12 @@
   },
   {
     "question": "Tell me about Sentiment Analysis",
-    "answer": "The sentiment analysis system combines a Morphological Sentence Pattern (MSP) model with a convolutional neural network. The idea is that systematically researching opinions yields information that is valuable to companies, and combining sentiment analysis with the MSP model obtains better results, with the MSP output improving performance. It is not one of the six projects featured on my portfolio site.",
+    "answer": "The sentiment analysis system combines a Morphological Sentence Pattern (MSP) model with a convolutional neural network. The idea is that systematically researching opinions yields information that is valuable to companies, and combining sentiment analysis with the MSP model obtains better results, with the MSP output improving performance. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "sentiment",
+      "msp",
       "nlp",
       "fastapi",
-      "msp",
+      "sentiment",
       "cnn",
       "tensorflow",
       "sentiment analysis"
@@ -1682,12 +1906,12 @@
   },
   {
     "question": "What is Sentiment Analysis?",
-    "answer": "The sentiment analysis system combines a Morphological Sentence Pattern (MSP) model with a convolutional neural network. The idea is that systematically researching opinions yields information that is valuable to companies, and combining sentiment analysis with the MSP model obtains better results, with the MSP output improving performance. It is not one of the six projects featured on my portfolio site.",
+    "answer": "The sentiment analysis system combines a Morphological Sentence Pattern (MSP) model with a convolutional neural network. The idea is that systematically researching opinions yields information that is valuable to companies, and combining sentiment analysis with the MSP model obtains better results, with the MSP output improving performance. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "sentiment",
+      "msp",
       "nlp",
       "fastapi",
-      "msp",
+      "sentiment",
       "cnn",
       "tensorflow",
       "sentiment analysis"
@@ -1697,12 +1921,12 @@
   },
   {
     "question": "How does Sentiment Analysis work?",
-    "answer": "The sentiment analysis system combines a Morphological Sentence Pattern (MSP) model with a convolutional neural network. The idea is that systematically researching opinions yields information that is valuable to companies, and combining sentiment analysis with the MSP model obtains better results, with the MSP output improving performance. It is not one of the six projects featured on my portfolio site.",
+    "answer": "The sentiment analysis system combines a Morphological Sentence Pattern (MSP) model with a convolutional neural network. The idea is that systematically researching opinions yields information that is valuable to companies, and combining sentiment analysis with the MSP model obtains better results, with the MSP output improving performance. It is not one of the seven projects featured on my portfolio site.",
     "keywords": [
-      "sentiment",
+      "msp",
       "nlp",
       "fastapi",
-      "msp",
+      "sentiment",
       "cnn",
       "tensorflow",
       "sentiment analysis"
