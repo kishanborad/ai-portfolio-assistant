@@ -320,5 +320,8 @@
   {"phrase": "shift-left", "target": "What is shift-left to you?"},
   {"phrase": "shift left", "target": "What is shift-left to you?"},
   {"phrase": "decision tree", "target": "What did you publish on decision trees?"},
-  {"tokens": ["ijariit"], "target": "What did you publish on decision trees?"}
+  {"tokens": ["ijariit"], "target": "What did you publish on decision trees?"},
+  {"phrase": "what are you doing", "target": "What are you doing?"},
+  {"phrase": "what do you do now", "target": "What are you doing?"},
+  {"phrase": "current role", "target": "What are you doing?"}
 ]
