@@ -46,7 +46,7 @@
   },
   {
     "question": "Show me your projects",
-    "answer": "I've built 6 interactive playgrounds that run in the browser with no server or signup needed: AI Portfolio Assistant, AI Test Generator, Event-Stream Playground, SQL Analytics Workbench, Test Runner Playground, and Visual Regression Lab. Want details on any of them?",
+    "answer": "I've built 6 interactive playgrounds that run in the browser, no signup needed: AI Portfolio Assistant, AI Test Generator, Event-Stream Playground, SQL Analytics Workbench, Test Runner Playground, and Visual Regression Lab. Questions to the AI Portfolio Assistant are logged anonymously to improve answers. Want details on any of them?",
     "keywords": [
       "projects",
       "portfolio",
@@ -545,7 +545,7 @@
   },
   {
     "question": "Tell me about Projects Overview",
-    "answer": "My portfolio site features six projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, and the AI Test Generator. I have built ten public repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They all run client-side in the browser with no server, and they are all public on my GitHub. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
+    "answer": "My portfolio site features six projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, and the AI Test Generator. I have built ten public repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They run client-side in the browser and are all public on my GitHub. Questions to the AI Portfolio Assistant are logged anonymously to improve answers. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
     "keywords": [
       "overview",
       "demos",
@@ -561,7 +561,7 @@
   },
   {
     "question": "What is Projects Overview?",
-    "answer": "My portfolio site features six projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, and the AI Test Generator. I have built ten public repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They all run client-side in the browser with no server, and they are all public on my GitHub. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
+    "answer": "My portfolio site features six projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, and the AI Test Generator. I have built ten public repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They run client-side in the browser and are all public on my GitHub. Questions to the AI Portfolio Assistant are logged anonymously to improve answers. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
     "keywords": [
       "overview",
       "demos",
@@ -577,7 +577,7 @@
   },
   {
     "question": "How does Projects Overview work?",
-    "answer": "My portfolio site features six projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, and the AI Test Generator. I have built ten public repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They all run client-side in the browser with no server, and they are all public on my GitHub. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
+    "answer": "My portfolio site features six projects: the Local AI Portfolio Assistant, the SQL Analytics Workbench, the Event-Stream Playground, the Test Runner Playground, the Visual Regression Lab, and the AI Test Generator. I have built ten public repos in total on GitHub; the other four are Kanha (a desktop-style AI assistant), AI Document Intelligence, the Bug Hunt Playground, and a sentiment analysis system. They run client-side in the browser and are all public on my GitHub. Questions to the AI Portfolio Assistant are logged anonymously to improve answers. My newest project is the AI Portfolio Assistant, the chatbot you are using right now.",
     "keywords": [
       "overview",
       "demos",
