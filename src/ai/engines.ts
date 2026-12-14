@@ -1,6 +1,7 @@
 import type { FAQEntry, KeywordMapEntry, SuggestionChip } from '../types';
 import { STOPWORDS } from './retriever';
 import { DEFAULT_SUGGESTIONS } from './suggestions';
+import { capAnswerWords } from './answerGuard';
 
 // ── Template Engine (Tier 3) ───────────────────────────────────────────────
 
@@ -153,7 +154,7 @@ export class TemplateEngine {
     const rawTokens = this.tokenize(query);
     const conversational = conversationalReply(rawTokens);
     if (conversational) {
-      return { ...conversational, score: MATCH_THRESHOLD, matched: true };
+      return { ...conversational, answer: capAnswerWords(conversational.answer), score: MATCH_THRESHOLD, matched: true };
     }
     const queryTokens = rawTokens.filter((t) => !STOPWORDS.has(t));
     const boosted = this.aliasTargets(query);
@@ -198,7 +199,7 @@ export class TemplateEngine {
     }
 
     return {
-      answer: bestEntry.answer,
+      answer: capAnswerWords(bestEntry.answer),
       suggestions:
         bestEntry.suggestions.length > 0 ? bestEntry.suggestions : DEFAULT_SUGGESTIONS,
       score: bestScore,
@@ -242,6 +243,8 @@ export class WebGPUEngine {
           create: (params: {
             messages: Array<{ role: string; content: string }>;
             stream: boolean;
+            max_tokens: number;
+            temperature: number;
           }) => AsyncIterable<{ choices: Array<{ delta: { content?: string } }> }>;
         };
       };
@@ -253,6 +256,8 @@ export class WebGPUEngine {
         { role: 'user', content: prompt },
       ],
       stream: true,
+      max_tokens: 140,
+      temperature: 0.2,
     });
 
     let fullResponse = '';
@@ -314,7 +319,7 @@ export class WASMEngine {
         { role: 'system', content: systemPrompt },
         { role: 'user', content: prompt },
       ],
-      { max_new_tokens: 512 },
+      { max_new_tokens: 140 },
     );
 
     const lastMessage = result[0]?.generated_text?.[result[0].generated_text.length - 1];

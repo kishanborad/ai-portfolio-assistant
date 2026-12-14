@@ -20,7 +20,7 @@ export function capAnswerWords(text: string): string {
 }
 
 function isGarbage(words: string[], text: string): boolean {
-  if (words.length < 3) return true;
+  if (words.length < 1) return true;
   if ((text.match(/\?/g) ?? []).length > 2) return true;
   if (/\d{12,}|[^\w\s]{12,}/.test(text)) return true;
   const noLetters = words.filter((w) => !/[a-z]/i.test(w)).length;
