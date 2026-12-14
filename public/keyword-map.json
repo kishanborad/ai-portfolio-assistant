@@ -291,5 +291,19 @@
   {
     "phrase": "phi-3",
     "target": "What model does this assistant use?"
-  }
+  },
+  {"phrase": "essay grader", "target": "Tell me about the Essay grader and video interview tools."},
+  {"phrase": "video interview", "target": "Tell me about the Essay grader and video interview tools."},
+  {"phrase": "browsers did you test", "target": "Which browsers did you test on at Quantiphi?"},
+  {"tokens": ["chrome", "firefox", "opera"], "target": "Which browsers did you test on at Quantiphi?"},
+  {"phrase": "career progressed", "target": "How has your career progressed?"},
+  {"phrase": "career progression", "target": "How has your career progressed?"},
+  {"phrase": "no webgpu", "target": "What happens if my browser has no WebGPU?"},
+  {"tokens": ["webgpu"], "target": "What happens if my browser has no WebGPU?"},
+  {"phrase": "why did you build the ai test generator", "target": "Why did you build the AI Test Generator?"},
+  {"phrase": "ignore dynamic", "target": "Can I ignore dynamic content in diffs?"},
+  {"phrase": "ignore regions", "target": "Can I ignore dynamic content in diffs?"},
+  {"phrase": "window functions", "target": "Does the SQL workbench support window functions and CTEs?"},
+  {"tokens": ["cte", "ctes"], "target": "Does the SQL workbench support window functions and CTEs?"},
+  {"phrase": "why did you build the event-stream", "target": "Why did you build the Event-Stream Playground?"}
 ]

@@ -110,6 +110,107 @@ STARTER_FAQS = [
         "category": "projects",
         "suggestions": [],
     },
+    {
+        "question": "Tell me about the Essay grader and video interview tools.",
+        "answer": (
+            "At iSchoolConnect I tested two AI tools used in admissions: an Essay/SOP "
+            "grader that assessed confidence, structure, plagiarism, and grammar, and "
+            "a video interview analyzer that evaluated behavioral traits, confidence "
+            "scores, facial expressions, and signs of cheating. I ran functional and "
+            "API tests on both tools, which used machine learning models."
+        ),
+        "keywords": ["essay", "sop", "grader", "video", "interview", "admissions"],
+        "category": "resume",
+        "suggestions": [],
+    },
+    {
+        "question": "Which browsers did you test on at Quantiphi?",
+        "answer": (
+            "At Quantiphi I executed functional, unit, and cross-browser testing "
+            "across Chrome, Firefox, IE, and Opera, remediating 80+ pre-launch UI "
+            "defects before every production release across all four product lines."
+        ),
+        "keywords": ["browsers", "chrome", "firefox", "opera", "cross-browser", "quantiphi"],
+        "category": "resume",
+        "suggestions": [],
+    },
+    {
+        "question": "How has your career progressed?",
+        "answer": (
+            "I went from intern to full-time Quality Analyst at Quantiphi, then to "
+            "Product Quality Specialist II at iSchoolConnect, then QA and Automation "
+            "Engineer at UL Solutions, then Software Engineer in Test at Prudential, "
+            "and since October 2026 I have been a Technical Product Manager at 4T "
+            "Manufacturing. Each step added scope: bigger suites, bigger teams, and "
+            "more ownership of strategy and delivery."
+        ),
+        "keywords": ["progressed", "progression", "trajectory", "career", "intern"],
+        "category": "resume",
+        "suggestions": [],
+    },
+    {
+        "question": "What happens if my browser has no WebGPU?",
+        "answer": (
+            "If your browser has no WebGPU, the assistant falls back to a smaller in- "
+            "browser model, Qwen2 via WASM. If neither works, or while a model is "
+            "downloading, it answers from a keyword map matched to known answers, "
+            "with a plain fallback and my contact links if nothing fits. Questions "
+            "are logged anonymously to improve answers."
+        ),
+        "keywords": ["webgpu", "wasm", "qwen2", "browser", "fallback"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "Why did you build the AI Test Generator?",
+        "answer": (
+            "I built it to bridge the gap between manual QA descriptions and "
+            "executable test scripts. You describe what to test in plain English or "
+            "record your clicks, and an in-browser LLM writes categorized test code, "
+            "runs it against a sandbox, and exports to Playwright or Cypress. Other "
+            "generators need API keys, cloud accounts, or subscriptions; this one "
+            "runs the model in the browser tab."
+        ),
+        "keywords": ["why", "generator", "bridge", "manual", "descriptions"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "Can I ignore dynamic content in diffs?",
+        "answer": (
+            "Yes. In the Visual Regression Lab you can draw ignore regions to exclude "
+            "dynamic content from the diff. You can also tune the color distance "
+            "threshold, set a mismatch percentage gate, control anti-aliasing, and "
+            "customize the diff highlight color."
+        ),
+        "keywords": ["ignore", "regions", "dynamic", "diffs", "visual", "regression"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "Does the SQL workbench support window functions and CTEs?",
+        "answer": (
+            "Yes. The SQL Analytics Workbench is backed by DuckDB compiled to "
+            "WebAssembly, so the SQL dialect supports window functions, CTEs, "
+            "aggregations, and joins. You write queries against preloaded datasets "
+            "and see results as tables or charts."
+        ),
+        "keywords": ["window", "functions", "cte", "ctes", "sql", "duckdb"],
+        "category": "projects",
+        "suggestions": [],
+    },
+    {
+        "question": "Why did you build the Event-Stream Playground?",
+        "answer": (
+            "I built it to internalize how distributed event systems behave under "
+            "pressure and to understand Kafka partition mechanics deeply enough to "
+            "teach them. It is a learning project: I have no verified professional "
+            "Kafka work in my roles, and I won't claim otherwise."
+        ),
+        "keywords": ["why", "event-stream", "kafka", "learning", "partition"],
+        "category": "projects",
+        "suggestions": [],
+    },
 ]
 
 
