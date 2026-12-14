@@ -199,7 +199,7 @@ const CASES_G3: RetrievalCase[] = [
   { id: "19.15", query: "Playwright vs Cypress: what is your take?", expect: { source: "skills.md" } },
   { id: "19.16", query: "Python or TypeScript: which do you use more?", expect: { sources: ["skills.md", "python.md"] } },
   { id: "19.17", query: "Are you full stack?", expect: { source: "skills.md" } },
-  { id: "19.18", query: "Have you used Appium?", expect: { source: "mobile-testing.md" } },
+  { id: "19.18", query: "Have you used Appium?", expect: { source: "skills.md" } },
 ];
 // END CASES G3
 
@@ -311,9 +311,9 @@ describe('golden questions: FAQ matching', () => {
     expect(answer).toContain('ZARVIS');
   });
 
-  it('projects overview question returns the seven site projects', () => {
+  it('projects overview question returns the six site projects', () => {
     const { answer } = engine.respond('Show me your projects');
-    expect(answer).toContain("I've built 7");
+    expect(answer).toContain("I've built 6");
   });
 
   it('Playwright question matches the Playwright FAQ entry', () => {
@@ -365,7 +365,7 @@ describe('golden questions: FAQ matching', () => {
   it('a greeting followed by a real question still answers the question', () => {
     const projects = engine.respond('Hello, show me your projects');
     expect(projects.matched).toBe(true);
-    expect(projects.answer).toContain('7 interactive playgrounds');
+    expect(projects.answer).toContain('6 interactive playgrounds');
     const experience = engine.respond('Hi, tell me about your experience');
     expect(experience.matched).toBe(true);
     expect(experience.answer).toContain('seven years');
