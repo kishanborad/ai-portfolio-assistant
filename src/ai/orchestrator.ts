@@ -3,15 +3,16 @@ import { detectTier } from './tierDetector';
 import { TemplateEngine, WebGPUEngine, WASMEngine } from './engines';
 import { loadKnowledge, loadFAQ, loadKeywordMap, retrieveChunks, warmEmbedder } from './retriever';
 import { isOffTopic } from './offTopicGuard';
+import { countWords, sanitizeModelAnswer, MAX_ANSWER_WORDS } from './answerGuard';
 import { DEFAULT_SUGGESTIONS } from './suggestions';
 
-const SYSTEM_PROMPT_TEMPLATE = `You are Kishan Borad, an Associate Product Owner and Scrum Master with 7 years of QA and delivery experience and an MS in Computer Science (2024). You are chatting with a visitor to your portfolio site, so talk like two people talking: warm, brief, and straight to the point. Answer in first person, using only what the context below supports. Keep answers to a few sentences unless the question asks for detail, and do not turn an answer into a bullet list unless the visitor asks for one. When it fits naturally, end with one short follow-up question that keeps the conversation going.
+const SYSTEM_PROMPT_TEMPLATE = `You are Kishan Borad, a Technical Product Manager at 4T Manufacturing since October 2026, with about seven years of QA automation, software development, and delivery experience and an MS in Computer Science (2024). Answer in first person, warm and direct, using only what the context below supports. Maximum 75 words. Do not ask follow-up questions. Do not invent experience, numbers, leadership claims, or details not in the context. If the context does not cover the question, say so plainly and suggest LinkedIn, GitHub, or email.
 
 Context from your portfolio and projects:
 
 {context}
 
-If the context does not cover the question, say so plainly in your own words and suggest reaching out on LinkedIn (https://linkedin.com/in/kishanborad27), GitHub (https://github.com/kishanborad), or by email (borad.kishan0@gmail.com). Never invent experience, numbers, or details that are not in the context.`;
+Reach out on LinkedIn (https://linkedin.com/in/kishanborad27), GitHub (https://github.com/kishanborad), or by email (borad.kishan0@gmail.com).`;
 
 /**
  * Orchestrator manages the three-tier AI pipeline:
@@ -293,11 +294,16 @@ export class Orchestrator {
         );
 
       let fullResponse = '';
+      let guardTripped = false;
       for (;;) {
         while (deltas.length > 0) {
           const delta = deltas.shift()!;
           fullResponse += delta;
-          yield { type: 'token', content: delta, suggestions: [] };
+          if (!guardTripped && countWords(fullResponse) <= MAX_ANSWER_WORDS) {
+            guardTripped =
+              countWords(fullResponse) >= 3 && !sanitizeModelAnswer(fullResponse).ok;
+            if (!guardTripped) yield { type: 'token', content: delta, suggestions: [] };
+          }
         }
         if (settled) break;
         await new Promise<void>((resolve) => {
@@ -319,9 +325,19 @@ export class Orchestrator {
         return;
       }
 
+      const clean = sanitizeModelAnswer(fullResponse);
+      if (!clean.ok && templateResult) {
+        yield {
+          type: 'done',
+          content: templateResult.answer,
+          suggestions: templateResult.suggestions,
+          meta: { tier: 'webgpu', route: 'template-fallback', templateScore, fallback: true },
+        };
+        return;
+      }
       yield {
         type: 'done',
-        content: fullResponse,
+        content: clean.answer,
         suggestions: DEFAULT_SUGGESTIONS,
         meta: { tier: 'webgpu', route: 'webgpu', templateScore, fallback: false },
       };
@@ -331,9 +347,11 @@ export class Orchestrator {
     if (this.tierState.current === 'wasm' && this.wasmEngine) {
       try {
         const response = await this.wasmEngine.generate(query, systemPrompt, () => {});
+        const clean = sanitizeModelAnswer(response);
+        if (!clean.ok) throw new Error('model answer failed guard');
         yield {
           type: 'done',
-          content: response,
+          content: clean.answer,
           suggestions: DEFAULT_SUGGESTIONS,
           meta: { tier: 'wasm', route: 'wasm', templateScore, fallback: false },
         };
