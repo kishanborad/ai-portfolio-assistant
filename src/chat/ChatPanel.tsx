@@ -24,6 +24,11 @@ const STARTER_CHIPS: SuggestionChip[] = [
 ];
 
 const THEME_STORAGE_KEY = 'assistant-theme';
+// Human response sync: think first, then type the answer out, then wait.
+const THINK_MS = 1400;
+const ANSWER_TIMEOUT_MS = 8000;
+const TIMEOUT_FALLBACK = "I did not catch that clearly. Ask me about my experience, projects, skills, or current role at 4T Manufacturing, and I will answer from my portfolio facts.";
+const wait = (ms: number) => new Promise<void>((r) => window.setTimeout(r, ms));
 
 function readInitialTheme(embed: boolean): Theme {
   // In embed mode the embedding page may lock the theme (?embed=1&theme=day).
@@ -92,7 +97,7 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
     }
   });
   const messagesEndRef = useRef<HTMLDivElement>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -142,6 +147,29 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
 
   const avatarState = isTyping ? 'thinking' : justAnswered ? 'speaking' : 'idle';
 
+  // Reveal a complete answer like a person typing it: the avatar stays
+  // in thinking pose for THINK_MS, switches to typing while words appear
+  // progressively, then answered sends it back to seated waiting.
+  const revealAnswer = useCallback(async (botMessage: Message, answer: string, startedAt: number) => {
+    await wait(Math.max(0, THINK_MS - (Date.now() - startedAt)));
+    postAvatarEvent('answering');
+    setIsStreaming(true);
+    const words = answer.split(/\s+/).filter(Boolean);
+    const step = words.length > 45 ? 3 : 2;
+    const interval = Math.max(55, Math.min(110, Math.round(2400 / Math.max(1, Math.ceil(words.length / step)))));
+    let shown = '';
+    for (let i = 0; i < words.length; i += step) {
+      shown = words.slice(0, i + step).join(' ');
+      const content = shown;
+      setMessages((prev) => prev.some((m) => m.id === botMessage.id)
+        ? prev.map((m) => (m.id === botMessage.id ? { ...m, content } : m))
+        : [...prev, { ...botMessage, content }]);
+      if (i + step < words.length) await wait(interval);
+    }
+    setMessages((prev) => prev.map((m) => (m.id === botMessage.id ? { ...m, content: answer } : m)));
+    postAvatarEvent('answered');
+  }, []);
+
   const handleSend = useCallback(async (query: string) => {
     if (!query.trim() || isTyping) return;
 
@@ -155,7 +183,7 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
 
     setMessages((prev) => [...prev, userMessage]);
     postAvatarEvent('thinking');
-    setInput('');
+    setInput(''); if (inputRef.current) inputRef.current.style.height = 'auto';
     setSuggestions([]);
     setIsTyping(true);
     setIsStreaming(false);
@@ -171,7 +199,6 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
       timestamp: Date.now(),
     };
     let botContent = '';
-    let started = false;
     let firstTokenMs: number | null = null;
     let meta: ResponseMeta | undefined;
     const startedAt = Date.now();
@@ -193,9 +220,7 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
         durationMs: Date.now() - startedAt,
         firstTokenMs: null,
       });
-      postAvatarEvent('answering');
-      setMessages((prev) => [...prev, { ...botMessage, content: fast.answer }]);
-      postAvatarEvent('answered');
+      await revealAnswer(botMessage, fast.answer, startedAt);
       setIsTyping(false);
       setIsStreaming(false);
       setJustAnswered(true);
@@ -205,27 +230,32 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
       return;
     }
 
-    for await (const chunk of orchestrator.send(query)) {
+    // Buffer the model answer while the avatar thinks. If nothing
+    // completes within 8 seconds, fall back instead of stuck thinking.
+    const iterator = orchestrator.send(query)[Symbol.asyncIterator]();
+    let timedOut = false;
+    for (;;) {
+      const remaining = ANSWER_TIMEOUT_MS - (Date.now() - startedAt);
+      if (remaining <= 0) { timedOut = true; break; }
+      const next = await Promise.race([
+        iterator.next(),
+        wait(remaining).then(() => null),
+      ]);
+      if (next === null) { timedOut = true; break; }
+      if (next.done) break;
+      const chunk = next.value;
       if (chunk.type === 'token') {
-        if (firstTokenMs === null) {
-          firstTokenMs = Date.now() - startedAt;
-        }
+        if (firstTokenMs === null) firstTokenMs = Date.now() - startedAt;
         botContent += chunk.content;
-        if (!started) {
-          started = true;
-          postAvatarEvent('answering');
-          setIsStreaming(true);
-          setMessages((prev) => [...prev, { ...botMessage, content: botContent }]);
-        } else {
-          setMessages((prev) => prev.map((m) => (m.id === botMessage.id ? { ...m, content: botContent } : m)));
-        }
       } else if (chunk.type === 'done') {
         botContent = chunk.content;
         meta = chunk.meta;
-        if (chunk.suggestions.length > 0) {
-          setSuggestions(chunk.suggestions);
-        }
+        if (chunk.suggestions.length > 0) setSuggestions(chunk.suggestions);
       }
+    }
+    if (timedOut || !botContent.trim()) {
+      botContent = TIMEOUT_FALLBACK;
+      meta = { tier: tierState.current, route: 'template-fallback', templateScore: null, fallback: true };
     }
 
     // Record the question and how it was answered, server-side only,
@@ -240,19 +270,14 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
       firstTokenMs,
     });
 
-    postAvatarEvent('answered');
-    if (!started) {
-      setMessages((prev) => [...prev, { ...botMessage, content: botContent }]);
-    } else {
-      setMessages((prev) => prev.map((m) => (m.id === botMessage.id ? { ...m, content: botContent } : m)));
-    }
+    await revealAnswer(botMessage, botContent, startedAt);
     setIsTyping(false);
     setIsStreaming(false);
     setJustAnswered(true);
     window.clearTimeout(answerTimerRef.current);
     answerTimerRef.current = window.setTimeout(() => setJustAnswered(false), 3500);
     inputRef.current?.focus();
-  }, [orchestrator, tierState, isTyping]);
+  }, [orchestrator, tierState, isTyping, revealAnswer]);
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'Enter' && !e.shiftKey) {
@@ -294,14 +319,14 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
       )}
 
       {/* Messages */}
-      <div className="flex-1 px-5 py-5 overflow-y-auto flex flex-col gap-5">
+      <div className="flex-1 px-4 py-4 overflow-y-auto flex flex-col gap-4 scroll-smooth">
         {messages.map((msg) => (
           <MessageBubble key={msg.id} message={msg} embed={embed} />
         ))}
 
         {/* Suggestion chips after last bot message */}
-        {suggestions.length > 0 && !isTyping && (
-          <div className="flex gap-2 flex-wrap ml-10">
+        {suggestions.length > 0 && !isTyping && messages.length === 1 && (
+          <div className="flex gap-2 flex-wrap ml-9 max-w-[85%]">
             {suggestions.map((chip) => (
               <button
                 key={chip.query}
@@ -316,8 +341,7 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
 
         {/* Typing indicator: only until the first streamed token lands */}
         {isTyping && !isStreaming && (
-          <div className="flex gap-3 max-w-[85%] opacity-60">
-            <Avatar state="thinking" sizeClass="h-7 w-7" />
+          <div className="flex gap-3 max-w-[85%] opacity-60 ml-9" aria-label="Kishan is thinking">
             <div className="bg-chip border border-line rounded-tl-[4px] rounded-tr-xl rounded-br-xl rounded-bl-xl px-5 py-3 flex gap-1 items-center">
               <span className="w-1.5 h-1.5 rounded-full bg-accent" style={{ animation: 'typing-dot 1.4s 0s infinite' }} />
               <span className="w-1.5 h-1.5 rounded-full bg-accent" style={{ animation: 'typing-dot 1.4s 0.2s infinite' }} />
@@ -331,15 +355,15 @@ export const ChatPanel = forwardRef<{ sendMessage: (query: string) => void }, Ch
 
       {/* Input bar */}
       <div className="px-5 py-3 border-t border-line bg-navy-deep/50">
-        <div className="flex gap-3 items-center">
-          <input
+        <div className="flex gap-3 items-end">
+          <textarea
             ref={inputRef}
-            type="text"
+            rows={1}
             value={input}
-            onChange={(e) => { setInput(e.target.value); postAvatarEvent('user-typing'); }}
+            onChange={(e) => { setInput(e.target.value); postAvatarEvent('user-typing'); e.target.style.height = 'auto'; e.target.style.height = `${Math.min(96, e.target.scrollHeight)}px`; }}
             onKeyDown={handleKeyDown}
             placeholder="Ask about his work, projects, or skills..."
-            className={`flex-1 bg-surface border border-line rounded-xl px-4 py-2.5 ${embed ? 'text-[13px]' : 'text-sm'} text-ink placeholder:text-dimmed focus:outline-none focus:ring-2 focus:ring-accent/30 focus:shadow-glow transition-all duration-200`}
+            className={`flex-1 bg-surface border border-line rounded-xl px-4 py-2.5 ${embed ? 'text-[13px]' : 'text-sm'} text-ink placeholder:text-dimmed focus:outline-none focus:ring-2 focus:ring-accent/30 focus:shadow-glow transition-all duration-200 resize-none overflow-y-auto leading-relaxed max-h-24`}
             disabled={isTyping}
           />
           <button
