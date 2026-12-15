@@ -57,7 +57,7 @@ STARTER_FAQS = [
             "consolidated Bills of Materials (BOMs) for client jobs. Before "
             "that I spent about seven years in QA automation and software "
             "development, most recently at Prudential Financial from July "
-            "2025 to August 2026. Want to know about a specific role or project?"
+            "2025 to August 2026."
         ),
         "keywords": ["experience", "work", "career", "background", "resume"],
         "category": "resume",
@@ -329,6 +329,19 @@ STARTER_FAQS = [
         "category": "resume",
         "suggestions": [],
     },
+    {
+        "question": "What is the best part of your work?",
+        "answer": (
+            "The best part is turning messy real-world problems into products "
+            "people actually use. At 4T Manufacturing I build AI automation and "
+            "a ShopKeeper dashboard that help the production floor see jobs, due "
+            "dates, and readiness clearly. I enjoy connecting client needs, "
+            "quality, and delivery so the final product works in real life."
+        ),
+        "keywords": ["best", "part", "favorite", "favourite", "enjoy", "love", "work"],
+        "category": "personality",
+        "suggestions": [],
+    },
 ]
 
 
@@ -339,7 +352,7 @@ def _build_projects_overview(knowledge_dir: str) -> dict:
     if not os.path.isdir(projects_dir):
         return {
             "question": "Show me your projects",
-            "answer": "I've built interactive playgrounds that run in the browser. Want details?",
+            "answer": "I have built interactive projects that run in the browser with no signup needed, each with a live demo and code linked from my Work page.",
             "keywords": ["projects", "portfolio", "built", "playground", "work", "demos"],
             "category": "projects",
             "suggestions": [],
@@ -357,10 +370,9 @@ def _build_projects_overview(knowledge_dir: str) -> dict:
     count = len(titles)
     names = ", ".join(titles)
     answer = (
-        f"I've built {count} interactive playgrounds that run in the browser, "
-        f"no signup needed: {names}. "
-        f"Questions are logged anonymously to improve answers. "
-        f"Want details on any of them?"
+        f"I have built {count} interactive projects that run in the browser "
+        f"with no signup needed: {names}. Each one has a live demo and code "
+        f"linked from my Work page."
     )
 
     suggestions = []
