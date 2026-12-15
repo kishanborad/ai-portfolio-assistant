@@ -367,7 +367,7 @@ describe('golden questions: FAQ matching', () => {
   it('a greeting followed by a real question still answers the question', () => {
     const projects = engine.respond('Hello, show me your projects');
     expect(projects.matched).toBe(true);
-    expect(projects.answer).toContain('7 interactive playgrounds');
+    expect(projects.answer).toContain('seven interactive projects');
     const experience = engine.respond('Hi, tell me about your experience');
     expect(experience.matched).toBe(true);
     expect(experience.answer).toContain('seven years');
