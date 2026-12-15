@@ -22,7 +22,7 @@ export function MessageBubble({ message, embed = false }: MessageBubbleProps) {
   if (message.role === 'user') {
     return (
       <div className="flex flex-col items-end gap-1">
-        <div className={`gradient-accent rounded-xl rounded-br-[4px] px-4 py-3 max-w-[70%] ${embed ? 'text-[13px]' : 'text-sm'} leading-relaxed text-on-accent`}>
+        <div className={`gradient-accent rounded-xl rounded-br-[4px] px-3.5 py-2.5 max-w-[78%] ${embed ? 'text-[13px]' : 'text-sm'} leading-relaxed text-on-accent`}>
           {message.content}
         </div>
         <span className="text-[10px] text-dimmed">{time}</span>
@@ -32,9 +32,9 @@ export function MessageBubble({ message, embed = false }: MessageBubbleProps) {
 
   return (
     <div className="flex gap-3 max-w-[85%]">
-      <Avatar sizeClass="h-7 w-7" animated={false} />
+      <Avatar sizeClass="h-8 w-8" animated={false} />
       <div className="flex flex-col gap-1 min-w-0">
-        <div className={`bg-chip border border-line rounded-xl rounded-tl-[4px] px-4 py-3 ${embed ? 'text-[13px]' : 'text-sm'} leading-relaxed`}>
+        <div className={`bg-chip border border-line rounded-xl rounded-tl-[4px] px-3.5 py-2.5 ${embed ? 'text-[13px]' : 'text-sm'} leading-[1.55] whitespace-pre-wrap break-words`}>
           {message.content}
         </div>
         <span className="text-[10px] text-dimmed">{time}</span>

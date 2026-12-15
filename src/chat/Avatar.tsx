@@ -74,7 +74,7 @@ export function Avatar({ state = 'idle', sizeClass, animated = true, onGreetingD
     typeof window !== 'undefined' &&
     typeof window.matchMedia === 'function' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const frame = `relative shrink-0 overflow-hidden rounded-full shadow-glow ${sizeClass}`;
+  const frame = `relative shrink-0 overflow-visible ${sizeClass}`;
   const stillMotion = variant !== 0 && state !== 'idle';
 
   // Variants 1 to 5 greet with a still image, so no video ends to signal
@@ -88,7 +88,7 @@ export function Avatar({ state = 'idle', sizeClass, animated = true, onGreetingD
   if (!animated || reducedMotion) {
     return (
       <div className={frame} role="img" aria-label="Doodle avatar of Kishan">
-        <img src={still} alt="" className="h-full w-full object-cover" />
+        <img src="https://www.kishanborad.com/avatar-transparent/seated-still.webp" alt="" className="h-full w-full object-contain" />
       </div>
     );
   }
@@ -102,7 +102,7 @@ export function Avatar({ state = 'idle', sizeClass, animated = true, onGreetingD
           key={state}
           src={still}
           alt=""
-          className={`h-full w-full object-cover ${motionClass}`}
+          className={`h-full w-full object-contain ${motionClass}`}
           aria-hidden="true"
         />
       </div>
@@ -113,7 +113,7 @@ export function Avatar({ state = 'idle', sizeClass, animated = true, onGreetingD
     <div className={frame} role="img" aria-label="Doodle avatar of Kishan">
       <video
         key={`${variant}-${state}`}
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full object-contain"
         src={variant === 0 ? ORIGINAL_VIDEOS[state] : idleVideoFor(variant)}
         poster={still}
         autoPlay
