@@ -323,5 +323,10 @@
   {"tokens": ["ijariit"], "target": "What did you publish on decision trees?"},
   {"phrase": "what are you doing", "target": "What are you doing?"},
   {"phrase": "what do you do now", "target": "What are you doing?"},
-  {"phrase": "current role", "target": "What are you doing?"}
+  {"phrase": "current role", "target": "What are you doing?"},
+  {"phrase": "best part of your work", "target": "What is the best part of your work?"},
+  {"phrase": "best part of work", "target": "What is the best part of your work?"},
+  {"phrase": "what do you enjoy most", "target": "What is the best part of your work?"},
+  {"phrase": "favorite part of your job", "target": "What is the best part of your work?"},
+  {"phrase": "favourite part of your job", "target": "What is the best part of your work?"}
 ]
