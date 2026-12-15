@@ -1,7 +1,7 @@
 [
   {
     "question": "Tell me about your experience",
-    "answer": "Since October 2026 I have been a Technical Product Manager at 4T Manufacturing, building AI automation for inventory reports, a live production-floor dashboard from ShopKeeper data, and consolidated Bills of Materials (BOMs) for client jobs. Before that I spent about seven years in QA automation and software development, most recently at Prudential Financial from July 2025 to August 2026. Want to know about a specific role or project?",
+    "answer": "Since October 2026 I have been a Technical Product Manager at 4T Manufacturing, building AI automation for inventory reports, a live production-floor dashboard from ShopKeeper data, and consolidated Bills of Materials (BOMs) for client jobs. Before that I spent about seven years in QA automation and software development, most recently at Prudential Financial from July 2025 to August 2026.",
     "keywords": [
       "experience",
       "work",
@@ -308,7 +308,7 @@
   },
   {
     "question": "Show me your projects",
-    "answer": "I've built 7 interactive playgrounds that run in the browser, no signup needed: AI Portfolio Assistant, AI Test Generator, Event-Stream Playground, Release Readiness Dashboard, SQL Analytics Workbench, Test Runner Playground, Visual Regression Lab. Questions are logged anonymously to improve answers. Want details on any of them?",
+    "answer": "I have built seven interactive projects that run in the browser with no signup needed: AI Portfolio Assistant, AI Test Generator, Event-Stream Playground, Release Readiness Dashboard, SQL Analytics Workbench, Test Runner Playground, and Visual Regression Lab. Each one has a live demo and code linked from my Work page.",
     "keywords": [
       "projects",
       "portfolio",
@@ -779,7 +779,7 @@
   },
   {
     "question": "Tell me about your Professional Experience",
-    "answer": "My timeline: Quantiphi, August 2018 to December 2019; iSchoolConnect, December 2019 to August 2022; UL Solutions, July 2024 to June 2025; Prudential Financial, July 2025 to August 2026; and Technical Product Manager at 4T Manufacturing since October 2026. Before 4T, I spent about seven years in QA automation and software development across four companies.",
+    "answer": "Since October 2026 I have been a Technical Product Manager at 4T Manufacturing. Before that: Prudential Financial, July 2025 to August 2026; UL Solutions, July 2024 to June 2025; iSchoolConnect, December 2019 to August 2022; and Quantiphi, August 2018 to December 2019. That earlier work was about seven years in QA automation and software development.",
     "keywords": [
       "career",
       "work",
@@ -795,7 +795,7 @@
   },
   {
     "question": "What is your Professional Experience?",
-    "answer": "My timeline: Quantiphi, August 2018 to December 2019; iSchoolConnect, December 2019 to August 2022; UL Solutions, July 2024 to June 2025; Prudential Financial, July 2025 to August 2026; and Technical Product Manager at 4T Manufacturing since October 2026. Before 4T, I spent about seven years in QA automation and software development across four companies.",
+    "answer": "Since October 2026 I have been a Technical Product Manager at 4T Manufacturing. Before that: Prudential Financial, July 2025 to August 2026; UL Solutions, July 2024 to June 2025; iSchoolConnect, December 2019 to August 2022; and Quantiphi, August 2018 to December 2019. That earlier work was about seven years in QA automation and software development.",
     "keywords": [
       "career",
       "work",
@@ -1843,7 +1843,7 @@
   },
   {
     "question": "Tell me about Projects Overview",
-    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system. Questions to the assistant are logged anonymously to improve answers.",
+    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system.",
     "keywords": [
       "newest",
       "flagship",
@@ -1859,7 +1859,7 @@
   },
   {
     "question": "What is Projects Overview?",
-    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system. Questions to the assistant are logged anonymously to improve answers.",
+    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system.",
     "keywords": [
       "newest",
       "flagship",
@@ -1875,7 +1875,7 @@
   },
   {
     "question": "How does Projects Overview work?",
-    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system. Questions to the assistant are logged anonymously to improve answers.",
+    "answer": "My site features seven projects: Local AI Portfolio Assistant, SQL Analytics Workbench, Event-Stream Playground, Test Runner Playground, Visual Regression Lab, AI Test Generator, and Release Readiness Dashboard. I have eleven public project repos total; the other four are Kanha, AI Document Intelligence, Bug Hunt Playground, and a sentiment analysis system.",
     "keywords": [
       "newest",
       "flagship",
@@ -1932,6 +1932,21 @@
       "sentiment analysis"
     ],
     "category": "projects",
+    "suggestions": []
+  },
+  {
+    "question": "What is the best part of your work?",
+    "answer": "The best part is turning messy real-world problems into products people actually use. At 4T Manufacturing I build AI automation and a ShopKeeper dashboard that help the production floor see jobs, due dates, and readiness clearly. I enjoy connecting client needs, quality, and delivery so the final product works in real life.",
+    "keywords": [
+      "best",
+      "part",
+      "favorite",
+      "favourite",
+      "enjoy",
+      "love",
+      "work"
+    ],
+    "category": "personality",
     "suggestions": []
   }
 ]
