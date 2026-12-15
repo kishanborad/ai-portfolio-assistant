@@ -315,7 +315,7 @@ describe('golden questions: FAQ matching', () => {
 
   it('projects overview question returns the seven site projects', () => {
     const { answer } = engine.respond('Show me your projects');
-    expect(answer).toContain("I've built 7");
+    expect(answer).toContain("seven interactive projects");
   });
 
   it('Playwright question matches the Playwright FAQ entry', () => {
