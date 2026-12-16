@@ -246,7 +246,7 @@ STARTER_FAQS = [
     {
         "question": "Does Bug Hunt use axe-core?",
         "answer": (
-            "Yes. Bug Hunt: Manual vs Automated runs three probe engines: "
+            "Bug Hunt: Manual vs Automated runs three probe engines: "
             "accessibility probes powered by axe-core, functional probes, and visual "
             "probes, against demo scenarios including a health form, a metric board, "
             "a shop, and a travel blog."
@@ -258,7 +258,7 @@ STARTER_FAQS = [
     {
         "question": "Does the sentiment analysis system support batch processing?",
         "answer": (
-            "Yes. The sentiment analysis system supports batch processing and part- "
+            "The sentiment analysis system supports batch processing and part- "
             "of-speech tagging, with Swagger API docs. It has a FastAPI backend using "
             "TensorFlow and NLTK, and a Next.js frontend, combining a Morphological "
             "Sentence Pattern model with a convolutional neural network."
@@ -342,6 +342,17 @@ STARTER_FAQS = [
         "category": "personality",
         "suggestions": [],
     },
+    {"question": 'What should I know about you?', "answer": 'I am Kishan Borad, based in California. Since October 2026 I have been a Technical Product Manager at 4T Manufacturing, building AI automation, a ShopKeeper production dashboard, and consolidated Bills of Materials. Before that I spent about seven years in QA automation and software development, most recently at Prudential Financial.', "keywords": ['know', 'about', 'bio', 'background'], "category": 'personality', "suggestions": []},
+    {"question": 'What kind of work are you looking for?', "answer": 'I am targeting Product Owner, Associate Product Manager, Scrum Master, Agile Delivery Lead, and Associate Technical Program Manager roles, building on my current Technical Product Manager work at 4T Manufacturing and about seven years of QA and delivery experience.', "keywords": ['looking', 'target', 'roles', 'kind', 'work'], "category": 'personality', "suggestions": []},
+    {"question": 'How many devices did you test at UL?', "answer": 'At UL Solutions I automated SAR testing for wireless certification across about 50 devices per week in an accredited compliance lab, standardizing manual spreadsheet tracking. That was part of my QA and Automation Engineer role from July 2024 to June 2025.', "keywords": ['devices', 'ul', 'sar', 'wireless'], "category": 'resume', "suggestions": []},
+    {"question": 'List your projects.', "answer": 'My seven featured projects are AI Portfolio Assistant, AI Test Generator, Event-Stream Playground, Release Readiness Dashboard, SQL Analytics Workbench, Test Runner Playground, and Visual Regression Lab. Each has a live demo and code linked from my Work page.', "keywords": ['list', 'projects', 'featured', 'seven'], "category": 'projects', "suggestions": []},
+    {"question": 'Which projects use AI or LLMs?', "answer": 'AI Portfolio Assistant uses an in-browser language model with retrieval from my knowledge base. AI Test Generator uses an in-browser LLM to write categorized test code from plain English or recorded clicks. Both run the model on your device.', "keywords": ['ai', 'llm', 'llms', 'projects', 'model'], "category": 'projects', "suggestions": []},
+    {"question": 'Do you use RAG?', "answer": 'Yes, this assistant uses RAG, retrieval-augmented generation. A Python build script pre-embeds my knowledge base into 384-dimensional vectors using sentence-transformers. Your question is embedded in the browser, and the top five relevant chunks are injected into the model prompt as context.', "keywords": ['rag', 'retrieval', 'embeddings', 'vectors'], "category": 'projects', "suggestions": []},
+    {"question": 'What controls does the visual regression tool have?', "answer": 'In the Visual Regression Lab you can tune the color distance threshold, set a mismatch percentage gate, control anti-aliasing, draw ignore regions to exclude dynamic content, and customize the diff highlight color. Custom upload mode accepts your own baseline and candidate images.', "keywords": ['visual', 'regression', 'controls', 'threshold', 'mismatch'], "category": 'projects', "suggestions": []},
+    {"question": 'What charts can the SQL workbench make?', "answer": 'The SQL Analytics Workbench can visualize query results with six chart types via Observable Plot: bar, line, pie, scatter, area, and heatmap. Results can also stay in sortable tables.', "keywords": ['sql', 'charts', 'chart', 'workbench', 'observable'], "category": 'projects', "suggestions": []},
+    {"question": 'What classification does AI Document Intelligence do?', "answer": 'AI Document Intelligence runs document classification entirely in the browser, after OCR extracts text and named entity recognition identifies entities. Classification supports custom category training, so documents can be sorted into categories you define.', "keywords": ['classification', 'document', 'categories', 'custom'], "category": 'projects', "suggestions": []},
+    {"question": 'What report does Bug Hunt produce?', "answer": 'Bug Hunt presents findings as bug lists with pins and tooltips on the demo scenarios, plus a report card summarizing what the accessibility, functional, and visual probes found, showing what manual testing and automated probing each catch.', "keywords": ['bug', 'hunt', 'report', 'card', 'pins'], "category": 'projects', "suggestions": []},
+    {"question": 'Tell me about your quantum computing publication.', "answer": 'My experience page lists a technology review titled Quantum Computing: An Ability to Change the World, published in TECH-NEXT magazine, Volume 3, Issue 1, on FlipHTML5. The site card shows no authors or dates, so I cannot give more detail from verified sources.', "keywords": ['quantum', 'computing', 'publication', 'tech-next'], "category": 'resume', "suggestions": []},
 ]
 
 
