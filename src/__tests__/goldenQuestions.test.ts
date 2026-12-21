@@ -344,14 +344,10 @@ describe('golden questions: FAQ matching', () => {
     expect(answer).toContain('Shiv Dhar');
   });
 
-  it('salary question falls back to the contact channels without disclosing anything', () => {
-    // Single-keyword deflection queries score below the template
-    // threshold and hit the generic fallback, which gives the contact
-    // channels and no private facts. The retrieval tier carries the
-    // full deflection (see case 24.1).
+  it('salary question deflects to contact channels without disclosing anything', () => {
     const { answer } = engine.respond('What salary do you want?');
-    expect(answer).toContain("don't have specific details");
-    expect(answer).toContain('linkedin.com/in/kishanborad27');
+    expect(answer).toContain('do not publish salary expectations');
+    expect(answer).toContain('borad.kishan0@gmail.com');
   });
 
   // Greetings are handled by the template tier, not retrieval: the
