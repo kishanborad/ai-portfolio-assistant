@@ -320,7 +320,7 @@ describe('golden questions: FAQ matching', () => {
 
   it('Playwright question matches the Playwright FAQ entry', () => {
     const { answer } = engine.respond('Tell me about your Playwright experience');
-    expect(answer).toContain('primary automation stack');
+    expect(answer).toContain('core part of my automation work');
   });
 
   it('API testing question matches the API Testing FAQ entry', () => {
