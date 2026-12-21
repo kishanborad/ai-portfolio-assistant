@@ -465,5 +465,7 @@
 {"tokens": ["privacy"], "target": "How does this assistant work, and is it private?"},
 {"tokens": ["start"], "target": "When could you start?"},
 {"tokens": ["available"], "target": "When could you start?"},
-{"tokens": ["join"], "target": "When could you start?"}
+{"tokens": ["join"], "target": "When could you start?"},
+{"phrase": "tools did you use", "target": "What tools did you use at Prudential?"},
+{"phrase": "look at first", "target": "Which project should I look at first?"}
 ]
