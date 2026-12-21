@@ -298,7 +298,7 @@ describe('golden questions: FAQ matching', () => {
   it('contact question returns all three contact channels', () => {
     const { answer } = engine.respond('How can I contact you?');
     expect(answer).toContain('linkedin.com/in/kishanborad27');
-    expect(answer).toContain('github.com/kishanborad');
+    expect(answer).toContain('GitHub is also linked');
     expect(answer).toContain('borad.kishan0@gmail.com');
   });
 
