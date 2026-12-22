@@ -467,5 +467,14 @@
 {"tokens": ["available"], "target": "When could you start?"},
 {"tokens": ["join"], "target": "When could you start?"},
 {"phrase": "tools did you use", "target": "What tools did you use at Prudential?"},
-{"phrase": "look at first", "target": "Which project should I look at first?"}
+{"phrase": "look at first", "target": "Which project should I look at first?"},
+{"phrase": "automate at ul", "target": "What did you automate at UL Solutions?"},
+{"phrase": "visual regression tool", "target": "What does the visual regression tool do?"},
+{"tokens": ["zarvis"], "target": "What is ZARVIS?"},
+{"phrase": "document intelligence project", "target": "Tell me about the document intelligence project."},
+{"phrase": "sentiment analysis project", "target": "What is the sentiment analysis project?"},
+{"phrase": "ai projects", "target": "What AI projects have you built?"},
+{"tokens": ["flaky"], "target": "How do you handle flaky tests?"},
+{"phrase": "tell me more", "target": "Tell me more."},
+{"phrase": "list your publications", "target": "List your publications."}
 ]
