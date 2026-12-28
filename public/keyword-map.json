@@ -494,5 +494,15 @@
 {"phrase": "strongest technical skill", "target": "What is your strongest technical skill?"},
 {"phrase": "what is your strongest skill", "target": "What is your strongest technical skill?"},
 {"phrase": "what have you published", "target": "What have you published?"},
-{"phrase": "name all five of your publications", "target": "What have you published?"}
+{"phrase": "name all five of your publications", "target": "What have you published?"},
+{"phrase": "tell me about me", "target": "Tell me About Me"},
+{"phrase": "what are your about me", "target": "Tell me About Me"},
+{"phrase": "boundaries", "target": "What information do you not share through the assistant?"},
+{"phrase": "github profile", "target": "What is your GitHub profile link?"},
+{"phrase": "tell me about your education", "target": "What is your educational background?"},
+{"phrase": "tell me about your publications", "target": "List your publications."},
+{"phrase": "what are your publications", "target": "List your publications."},
+{"phrase": "mentoring and coordination", "target": "Have you mentored junior engineers?"},
+{"phrase": "currently employed", "target": "Are you currently employed?"},
+{"phrase": "are you working", "target": "Are you currently employed?"}
 ]
