@@ -504,5 +504,10 @@
 {"phrase": "what are your publications", "target": "List your publications."},
 {"phrase": "mentoring and coordination", "target": "Have you mentored junior engineers?"},
 {"phrase": "currently employed", "target": "Are you currently employed?"},
-{"phrase": "are you working", "target": "Are you currently employed?"}
+{"phrase": "are you working", "target": "Are you currently employed?"},
+{"phrase": "what is your mentoring and coordination", "target": "What is your Mentoring and Coordination?"},
+{"phrase": "tell me about ai portfolio assistant", "target": "Tell me about AI Portfolio Assistant"},
+{"phrase": "what is ai portfolio assistant", "target": "What is AI Portfolio Assistant?"},
+{"phrase": "what is your favorite project", "target": "What is your favorite project?"},
+{"phrase": "which tool do you prefer", "target": "Which tool do you prefer: Playwright or Cypress?"}
 ]
